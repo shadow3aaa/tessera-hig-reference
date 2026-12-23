@@ -20,14 +20,13 @@ let package = Package(
     targets: [
         .target(
             name: "HigShowcase",
-            path: "Sources/HigShowcase",
-            swiftLanguageModes: [.v5]
+            path: "Sources/HigShowcase"
         ),
         .executableTarget(
             name: "HigMacCapture",
             dependencies: ["HigShowcase"],
-            path: "Sources/HigMacCapture",
-            swiftLanguageModes: [.v5]
+            path: "Sources/HigMacCapture"
         ),
-    ]
+    ],
+    swiftLanguageModes: [.v5]
 )
