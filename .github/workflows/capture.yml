@@ -28,6 +28,7 @@ jobs:
 
       - name: Publish lossless PNGs & JSON manifests to captures branch
         env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           SOURCE_SHA: ${{ github.sha }}
         run: |
           cd captures_out
