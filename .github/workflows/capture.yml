@@ -1,0 +1,39 @@
+name: Capture HIG 27 Reference
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: hig-capture-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  capture:
+    name: Capture macOS 27, iOS 27 & iPadOS 27 Reference
+    runs-on: xcode-27
+    timeout-minutes: 30
+
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@v4
+
+      - name: Run native HIG captures
+        run: bash scripts/capture_all.sh captures_out
+
+      - name: Publish lossless PNGs & JSON manifests to captures branch
+        env:
+          SOURCE_SHA: ${{ github.sha }}
+        run: |
+          cd captures_out
+          git init -b captures
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "chore(captures): update Apple HIG 27 reference from ${SOURCE_SHA:0:7}"
+          git push --force "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" captures:captures
