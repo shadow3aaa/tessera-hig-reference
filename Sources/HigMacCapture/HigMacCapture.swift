@@ -76,7 +76,6 @@ private func runMacCaptures(outputDirectory: URL) throws {
             window.contentView = hostingView
             window.setContentSize(viewportSize)
 
-            // Order window softly into WindowServer backing store so NSHostingView & Table/Form/TextEditor lay out completely
             window.orderBack(nil)
 
             for _ in 0..<8 {
@@ -140,35 +139,34 @@ private func runMacCaptures(outputDirectory: URL) throws {
     }
 }
 
-@MainActor
-private func mainEntry() {
-    let app = NSApplication.shared
-    app.setActivationPolicy(.regular)
-    app.finishLaunching()
+@main
+struct HigMacCaptureCLI {
+    @MainActor
+    static func main() {
+        let app = NSApplication.shared
+        app.setActivationPolicy(.regular)
+        app.finishLaunching()
 
-    var outputPath = "captures_out/macos-27"
-    let args = CommandLine.arguments
-    if let idx = args.firstIndex(of: "--output"), idx + 1 < args.count {
-        outputPath = args[idx + 1]
+        var outputPath = "captures_out/macos-27"
+        let args = CommandLine.arguments
+        if let idx = args.firstIndex(of: "--output"), idx + 1 < args.count {
+            outputPath = args[idx + 1]
+        }
+        let outputURL = URL(fileURLWithPath: outputPath)
+
+        do {
+            try runMacCaptures(outputDirectory: outputURL)
+            print("[HigMacCapture] Completed all macOS captures -> \(outputURL.path)")
+            exit(0)
+        } catch {
+            fputs("[HigMacCapture] ERROR: \(error)\n", stderr)
+            exit(1)
+        }
     }
-    let outputURL = URL(fileURLWithPath: outputPath)
-
-    do {
-        try runMacCaptures(outputDirectory: outputURL)
-        print("[HigMacCapture] Completed all macOS captures -> \(outputURL.path)")
-        exit(0)
-    } catch {
-        fputs("[HigMacCapture] ERROR: \(error)\n", stderr)
-        exit(1)
-    }
-}
-
-MainActor.assumeIsolated {
-    mainEntry()
 }
 #else
 @main
-struct UnsupportedPlatformStub {
+struct HigMacCaptureCLI {
     static func main() {
         print("HigMacCapture is only supported on macOS.")
     }
