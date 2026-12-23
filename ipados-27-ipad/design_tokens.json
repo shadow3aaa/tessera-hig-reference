@@ -1,0 +1,707 @@
+{
+  "colors" : [
+    {
+      "dark" : {
+        "a" : 1,
+        "b" : 1,
+        "g" : 1,
+        "hex" : "#FFFFFFFF",
+        "r" : 1
+      },
+      "light" : {
+        "a" : 1,
+        "b" : 0,
+        "g" : 0,
+        "hex" : "#000000FF",
+        "r" : 0
+      },
+      "name" : "label"
+    },
+    {
+      "dark" : {
+        "a" : 0.6,
+        "b" : 0.9608,
+        "g" : 0.9216,
+        "hex" : "#EBEBF599",
+        "r" : 0.9216
+      },
+      "light" : {
+        "a" : 0.6,
+        "b" : 0.2627,
+        "g" : 0.2353,
+        "hex" : "#3C3C4399",
+        "r" : 0.2353
+      },
+      "name" : "secondaryLabel"
+    },
+    {
+      "dark" : {
+        "a" : 0.298,
+        "b" : 0.9608,
+        "g" : 0.9216,
+        "hex" : "#EBEBF54C",
+        "r" : 0.9216
+      },
+      "light" : {
+        "a" : 0.298,
+        "b" : 0.2627,
+        "g" : 0.2353,
+        "hex" : "#3C3C434C",
+        "r" : 0.2353
+      },
+      "name" : "tertiaryLabel"
+    },
+    {
+      "dark" : {
+        "a" : 0.1569,
+        "b" : 0.9608,
+        "g" : 0.9216,
+        "hex" : "#EBEBF528",
+        "r" : 0.9216
+      },
+      "light" : {
+        "a" : 0.1765,
+        "b" : 0.2627,
+        "g" : 0.2353,
+        "hex" : "#3C3C432D",
+        "r" : 0.2353
+      },
+      "name" : "quaternaryLabel"
+    },
+    {
+      "dark" : {
+        "a" : 0.298,
+        "b" : 0.9608,
+        "g" : 0.9216,
+        "hex" : "#EBEBF54C",
+        "r" : 0.9216
+      },
+      "light" : {
+        "a" : 0.298,
+        "b" : 0.2627,
+        "g" : 0.2353,
+        "hex" : "#3C3C434C",
+        "r" : 0.2353
+      },
+      "name" : "placeholderText"
+    },
+    {
+      "dark" : {
+        "a" : 0.5,
+        "b" : 0.3451,
+        "g" : 0.3294,
+        "hex" : "#54545880",
+        "r" : 0.3294
+      },
+      "light" : {
+        "a" : 0.12,
+        "b" : 0.2627,
+        "g" : 0.2353,
+        "hex" : "#3C3C431F",
+        "r" : 0.2353
+      },
+      "name" : "separator"
+    },
+    {
+      "dark" : {
+        "a" : 1,
+        "b" : 0.1725,
+        "g" : 0.1647,
+        "hex" : "#2A2A2CFF",
+        "r" : 0.1647
+      },
+      "light" : {
+        "a" : 1,
+        "b" : 0.9098,
+        "g" : 0.9059,
+        "hex" : "#E7E7E8FF",
+        "r" : 0.9059
+      },
+      "name" : "opaqueSeparator"
+    },
+    {
+      "dark" : {
+        "a" : 1,
+        "b" : 1,
+        "g" : 0.5176,
+        "hex" : "#0984FFFF",
+        "r" : 0.0353
+      },
+      "light" : {
+        "a" : 1,
+        "b" : 1,
+        "g" : 0.4784,
+        "hex" : "#007AFFFF",
+        "r" : 0
+      },
+      "name" : "link"
+    },
+    {
+      "dark" : {
+        "a" : 1,
+        "b" : 0,
+        "g" : 0,
+        "hex" : "#000000FF",
+        "r" : 0
+      },
+      "light" : {
+        "a" : 1,
+        "b" : 1,
+        "g" : 1,
+        "hex" : "#FFFFFFFF",
+        "r" : 1
+      },
+      "name" : "systemBackground"
+    },
+    {
+      "dark" : {
+        "a" : 1,
+        "b" : 0.1176,
+        "g" : 0.1098,
+        "hex" : "#1C1C1EFF",
+        "r" : 0.1098
+      },
+      "light" : {
+        "a" : 1,
+        "b" : 0.9686,
+        "g" : 0.949,
+        "hex" : "#F2F2F7FF",
+        "r" : 0.949
+      },
+      "name" : "secondarySystemBackground"
+    },
+    {
+      "dark" : {
+        "a" : 1,
+        "b" : 0.1804,
+        "g" : 0.1725,
+        "hex" : "#2C2C2EFF",
+        "r" : 0.1725
+      },
+      "light" : {
+        "a" : 1,
+        "b" : 1,
+        "g" : 1,
+        "hex" : "#FFFFFFFF",
+        "r" : 1
+      },
+      "name" : "tertiarySystemBackground"
+    },
+    {
+      "dark" : {
+        "a" : 1,
+        "b" : 0,
+        "g" : 0,
+        "hex" : "#000000FF",
+        "r" : 0
+      },
+      "light" : {
+        "a" : 1,
+        "b" : 0.9686,
+        "g" : 0.949,
+        "hex" : "#F2F2F7FF",
+        "r" : 0.949
+      },
+      "name" : "systemGroupedBackground"
+    },
+    {
+      "dark" : {
+        "a" : 1,
+        "b" : 0.1176,
+        "g" : 0.1098,
+        "hex" : "#1C1C1EFF",
+        "r" : 0.1098
+      },
+      "light" : {
+        "a" : 1,
+        "b" : 1,
+        "g" : 1,
+        "hex" : "#FFFFFFFF",
+        "r" : 1
+      },
+      "name" : "secondarySystemGroupedBackground"
+    },
+    {
+      "dark" : {
+        "a" : 1,
+        "b" : 0.1804,
+        "g" : 0.1725,
+        "hex" : "#2C2C2EFF",
+        "r" : 0.1725
+      },
+      "light" : {
+        "a" : 1,
+        "b" : 0.9686,
+        "g" : 0.949,
+        "hex" : "#F2F2F7FF",
+        "r" : 0.949
+      },
+      "name" : "tertiarySystemGroupedBackground"
+    },
+    {
+      "dark" : {
+        "a" : 0.36,
+        "b" : 0.502,
+        "g" : 0.4706,
+        "hex" : "#7878805C",
+        "r" : 0.4706
+      },
+      "light" : {
+        "a" : 0.2,
+        "b" : 0.502,
+        "g" : 0.4706,
+        "hex" : "#78788033",
+        "r" : 0.4706
+      },
+      "name" : "systemFill"
+    },
+    {
+      "dark" : {
+        "a" : 0.32,
+        "b" : 0.502,
+        "g" : 0.4706,
+        "hex" : "#78788052",
+        "r" : 0.4706
+      },
+      "light" : {
+        "a" : 0.16,
+        "b" : 0.502,
+        "g" : 0.4706,
+        "hex" : "#78788029",
+        "r" : 0.4706
+      },
+      "name" : "secondarySystemFill"
+    },
+    {
+      "dark" : {
+        "a" : 0.24,
+        "b" : 0.502,
+        "g" : 0.4627,
+        "hex" : "#7676803D",
+        "r" : 0.4627
+      },
+      "light" : {
+        "a" : 0.12,
+        "b" : 0.502,
+        "g" : 0.4627,
+        "hex" : "#7676801F",
+        "r" : 0.4627
+      },
+      "name" : "tertiarySystemFill"
+    },
+    {
+      "dark" : {
+        "a" : 0.18,
+        "b" : 0.502,
+        "g" : 0.4627,
+        "hex" : "#7676802E",
+        "r" : 0.4627
+      },
+      "light" : {
+        "a" : 0.08,
+        "b" : 0.502,
+        "g" : 0.4549,
+        "hex" : "#74748014",
+        "r" : 0.4549
+      },
+      "name" : "quaternarySystemFill"
+    },
+    {
+      "dark" : {
+        "a" : 1,
+        "b" : 1,
+        "g" : 0.5686,
+        "hex" : "#0091FFFF",
+        "r" : 0
+      },
+      "light" : {
+        "a" : 1,
+        "b" : 1,
+        "g" : 0.5333,
+        "hex" : "#0088FFFF",
+        "r" : 0
+      },
+      "name" : "tintColor"
+    },
+    {
+      "dark" : {
+        "a" : 1,
+        "b" : 1,
+        "g" : 0.5686,
+        "hex" : "#0091FFFF",
+        "r" : 0
+      },
+      "light" : {
+        "a" : 1,
+        "b" : 1,
+        "g" : 0.5333,
+        "hex" : "#0088FFFF",
+        "r" : 0
+      },
+      "name" : "systemBlue"
+    },
+    {
+      "dark" : {
+        "a" : 1,
+        "b" : 0.3451,
+        "g" : 0.8196,
+        "hex" : "#30D158FF",
+        "r" : 0.1882
+      },
+      "light" : {
+        "a" : 1,
+        "b" : 0.349,
+        "g" : 0.7804,
+        "hex" : "#34C759FF",
+        "r" : 0.2039
+      },
+      "name" : "systemGreen"
+    },
+    {
+      "dark" : {
+        "a" : 1,
+        "b" : 1,
+        "g" : 0.4863,
+        "hex" : "#6D7CFFFF",
+        "r" : 0.4275
+      },
+      "light" : {
+        "a" : 1,
+        "b" : 0.9608,
+        "g" : 0.3333,
+        "hex" : "#6155F5FF",
+        "r" : 0.3804
+      },
+      "name" : "systemIndigo"
+    },
+    {
+      "dark" : {
+        "a" : 1,
+        "b" : 0.1882,
+        "g" : 0.5725,
+        "hex" : "#FF9230FF",
+        "r" : 1
+      },
+      "light" : {
+        "a" : 1,
+        "b" : 0.1569,
+        "g" : 0.5529,
+        "hex" : "#FF8D28FF",
+        "r" : 1
+      },
+      "name" : "systemOrange"
+    },
+    {
+      "dark" : {
+        "a" : 1,
+        "b" : 0.3725,
+        "g" : 0.2157,
+        "hex" : "#FF375FFF",
+        "r" : 1
+      },
+      "light" : {
+        "a" : 1,
+        "b" : 0.3333,
+        "g" : 0.1765,
+        "hex" : "#FF2D55FF",
+        "r" : 1
+      },
+      "name" : "systemPink"
+    },
+    {
+      "dark" : {
+        "a" : 1,
+        "b" : 0.949,
+        "g" : 0.2039,
+        "hex" : "#DB34F2FF",
+        "r" : 0.8588
+      },
+      "light" : {
+        "a" : 1,
+        "b" : 0.8784,
+        "g" : 0.1882,
+        "hex" : "#CB30E0FF",
+        "r" : 0.7961
+      },
+      "name" : "systemPurple"
+    },
+    {
+      "dark" : {
+        "a" : 1,
+        "b" : 0.2706,
+        "g" : 0.2588,
+        "hex" : "#FF4245FF",
+        "r" : 1
+      },
+      "light" : {
+        "a" : 1,
+        "b" : 0.2353,
+        "g" : 0.2196,
+        "hex" : "#FF383CFF",
+        "r" : 1
+      },
+      "name" : "systemRed"
+    },
+    {
+      "dark" : {
+        "a" : 1,
+        "b" : 0.8784,
+        "g" : 0.8235,
+        "hex" : "#00D2E0FF",
+        "r" : 0
+      },
+      "light" : {
+        "a" : 1,
+        "b" : 0.8157,
+        "g" : 0.7647,
+        "hex" : "#00C3D0FF",
+        "r" : 0
+      },
+      "name" : "systemTeal"
+    },
+    {
+      "dark" : {
+        "a" : 1,
+        "b" : 0,
+        "g" : 0.8392,
+        "hex" : "#FFD600FF",
+        "r" : 1
+      },
+      "light" : {
+        "a" : 1,
+        "b" : 0,
+        "g" : 0.8,
+        "hex" : "#FFCC00FF",
+        "r" : 1
+      },
+      "name" : "systemYellow"
+    },
+    {
+      "dark" : {
+        "a" : 1,
+        "b" : 0.5765,
+        "g" : 0.5569,
+        "hex" : "#8E8E93FF",
+        "r" : 0.5569
+      },
+      "light" : {
+        "a" : 1,
+        "b" : 0.5765,
+        "g" : 0.5569,
+        "hex" : "#8E8E93FF",
+        "r" : 0.5569
+      },
+      "name" : "systemGray"
+    },
+    {
+      "dark" : {
+        "a" : 1,
+        "b" : 0.4,
+        "g" : 0.3882,
+        "hex" : "#636366FF",
+        "r" : 0.3882
+      },
+      "light" : {
+        "a" : 1,
+        "b" : 0.698,
+        "g" : 0.6824,
+        "hex" : "#AEAEB2FF",
+        "r" : 0.6824
+      },
+      "name" : "systemGray2"
+    },
+    {
+      "dark" : {
+        "a" : 1,
+        "b" : 0.2902,
+        "g" : 0.2824,
+        "hex" : "#48484AFF",
+        "r" : 0.2824
+      },
+      "light" : {
+        "a" : 1,
+        "b" : 0.8,
+        "g" : 0.7804,
+        "hex" : "#C7C7CCFF",
+        "r" : 0.7804
+      },
+      "name" : "systemGray3"
+    },
+    {
+      "dark" : {
+        "a" : 1,
+        "b" : 0.2353,
+        "g" : 0.2275,
+        "hex" : "#3A3A3CFF",
+        "r" : 0.2275
+      },
+      "light" : {
+        "a" : 1,
+        "b" : 0.8392,
+        "g" : 0.8196,
+        "hex" : "#D1D1D6FF",
+        "r" : 0.8196
+      },
+      "name" : "systemGray4"
+    },
+    {
+      "dark" : {
+        "a" : 1,
+        "b" : 0.1804,
+        "g" : 0.1725,
+        "hex" : "#2C2C2EFF",
+        "r" : 0.1725
+      },
+      "light" : {
+        "a" : 1,
+        "b" : 0.9176,
+        "g" : 0.898,
+        "hex" : "#E5E5EAFF",
+        "r" : 0.898
+      },
+      "name" : "systemGray5"
+    },
+    {
+      "dark" : {
+        "a" : 1,
+        "b" : 0.1176,
+        "g" : 0.1098,
+        "hex" : "#1C1C1EFF",
+        "r" : 0.1098
+      },
+      "light" : {
+        "a" : 1,
+        "b" : 0.9686,
+        "g" : 0.949,
+        "hex" : "#F2F2F7FF",
+        "r" : 0.949
+      },
+      "name" : "systemGray6"
+    }
+  ],
+  "osVersion" : "Version 27.2 (Build 24B8117)",
+  "platform" : "iOS",
+  "typography" : [
+    {
+      "ascender" : 32.37,
+      "capHeight" : 23.96,
+      "descender" : -8.2,
+      "fontName" : ".SFUI-Regular",
+      "leading" : 0.43,
+      "lineHeight" : 40.57,
+      "pointSize" : 34,
+      "style" : "largeTitle",
+      "xHeight" : 17.27
+    },
+    {
+      "ascender" : 26.66,
+      "capHeight" : 19.73,
+      "descender" : -6.75,
+      "fontName" : ".SFUI-Regular",
+      "leading" : 0.59,
+      "lineHeight" : 33.41,
+      "pointSize" : 28,
+      "style" : "title1",
+      "xHeight" : 14.22
+    },
+    {
+      "ascender" : 20.95,
+      "capHeight" : 15.5,
+      "descender" : -5.31,
+      "fontName" : ".SFUI-Regular",
+      "leading" : 1.75,
+      "lineHeight" : 26.25,
+      "pointSize" : 22,
+      "style" : "title2",
+      "xHeight" : 11.37
+    },
+    {
+      "ascender" : 19.04,
+      "capHeight" : 14.09,
+      "descender" : -4.82,
+      "fontName" : ".SFUI-Regular",
+      "leading" : 1.13,
+      "lineHeight" : 23.87,
+      "pointSize" : 20,
+      "style" : "title3",
+      "xHeight" : 10.44
+    },
+    {
+      "ascender" : 16.19,
+      "capHeight" : 11.98,
+      "descender" : -4.1,
+      "fontName" : ".SFUI-Semibold",
+      "leading" : 1.71,
+      "lineHeight" : 20.29,
+      "pointSize" : 17,
+      "style" : "headline",
+      "xHeight" : 9.07
+    },
+    {
+      "ascender" : 14.28,
+      "capHeight" : 10.57,
+      "descender" : -3.62,
+      "fontName" : ".SFUI-Regular",
+      "leading" : 2.1,
+      "lineHeight" : 17.9,
+      "pointSize" : 15,
+      "style" : "subheadline",
+      "xHeight" : 7.9
+    },
+    {
+      "ascender" : 16.19,
+      "capHeight" : 11.98,
+      "descender" : -4.1,
+      "fontName" : ".SFUI-Regular",
+      "leading" : 1.71,
+      "lineHeight" : 20.29,
+      "pointSize" : 17,
+      "style" : "body",
+      "xHeight" : 8.95
+    },
+    {
+      "ascender" : 15.23,
+      "capHeight" : 11.27,
+      "descender" : -3.86,
+      "fontName" : ".SFUI-Regular",
+      "leading" : 1.91,
+      "lineHeight" : 19.09,
+      "pointSize" : 16,
+      "style" : "callout",
+      "xHeight" : 8.42
+    },
+    {
+      "ascender" : 12.38,
+      "capHeight" : 9.16,
+      "descender" : -3.14,
+      "fontName" : ".SFUI-Regular",
+      "leading" : 2.49,
+      "lineHeight" : 15.51,
+      "pointSize" : 13,
+      "style" : "footnote",
+      "xHeight" : 6.84
+    },
+    {
+      "ascender" : 11.43,
+      "capHeight" : 8.46,
+      "descender" : -2.89,
+      "fontName" : ".SFUI-Regular",
+      "leading" : 1.68,
+      "lineHeight" : 14.32,
+      "pointSize" : 12,
+      "style" : "caption1",
+      "xHeight" : 6.32
+    },
+    {
+      "ascender" : 10.47,
+      "capHeight" : 7.75,
+      "descender" : -2.65,
+      "fontName" : ".SFUI-Regular",
+      "leading" : -0.13,
+      "lineHeight" : 13.13,
+      "pointSize" : 11,
+      "style" : "caption2",
+      "xHeight" : 5.79
+    }
+  ]
+}

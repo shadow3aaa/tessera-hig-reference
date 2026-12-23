@@ -1,0 +1,187 @@
+{
+  "appearance" : "dark",
+  "deviceName" : "iPad Pro 11-inch (M5)",
+  "elements" : [
+    {
+      "frame" : {
+        "height" : 30,
+        "width" : 24.5,
+        "x" : -12.25,
+        "y" : -15
+      },
+      "id" : "toolbar_share_button",
+      "kind" : "ToolbarButton",
+      "label" : "Share"
+    },
+    {
+      "frame" : {
+        "height" : 17,
+        "width" : 27,
+        "x" : -13.5,
+        "y" : -8.5
+      },
+      "id" : "toolbar_filter_button",
+      "kind" : "ToolbarButton",
+      "label" : "Filter"
+    },
+    {
+      "frame" : {
+        "height" : 1104,
+        "width" : 320,
+        "x" : 0,
+        "y" : 86
+      },
+      "id" : "navigation_sidebar",
+      "kind" : "Sidebar"
+    },
+    {
+      "frame" : {
+        "height" : 1052,
+        "width" : 514,
+        "x" : 320,
+        "y" : 138
+      },
+      "id" : "navigation_detail",
+      "kind" : "DetailColumn",
+      "label" : "Collections & Tables"
+    },
+    {
+      "frame" : {
+        "height" : 37,
+        "width" : 256,
+        "x" : 32,
+        "y" : 141
+      },
+      "id" : "sidebar_row_01_liquid_glass",
+      "kind" : "SidebarRow",
+      "label" : "Liquid Glass"
+    },
+    {
+      "frame" : {
+        "height" : 498,
+        "width" : 474,
+        "x" : 340,
+        "y" : 158
+      },
+      "id" : "box_data_table",
+      "kind" : "GroupBox",
+      "label" : "Sortable Multi-Column Table"
+    },
+    {
+      "frame" : {
+        "height" : 37,
+        "width" : 249,
+        "x" : 32,
+        "y" : 200
+      },
+      "id" : "sidebar_row_02_system_settings",
+      "kind" : "SidebarRow",
+      "label" : "System Settings"
+    },
+    {
+      "frame" : {
+        "height" : 434.69,
+        "width" : 442,
+        "x" : 356,
+        "y" : 205.31
+      },
+      "id" : "data_table_pipelines",
+      "kind" : "Table",
+      "label" : "GPU Pipelines"
+    },
+    {
+      "frame" : {
+        "height" : 37,
+        "width" : 253.5,
+        "x" : 32,
+        "y" : 259
+      },
+      "id" : "sidebar_row_03_controls_and_menus",
+      "kind" : "SidebarRow",
+      "label" : "Controls & Menus"
+    },
+    {
+      "frame" : {
+        "height" : 37,
+        "width" : 252,
+        "x" : 32,
+        "y" : 318
+      },
+      "id" : "sidebar_row_04_search_and_inputs",
+      "kind" : "SidebarRow",
+      "label" : "Search & Inputs"
+    },
+    {
+      "frame" : {
+        "height" : 37,
+        "width" : 245,
+        "x" : 32,
+        "y" : 377
+      },
+      "id" : "sidebar_row_05_collections",
+      "kind" : "SidebarRow",
+      "label" : "Collections & Tables"
+    },
+    {
+      "frame" : {
+        "height" : 37,
+        "width" : 256,
+        "x" : 32,
+        "y" : 436
+      },
+      "id" : "sidebar_row_06_indicators_and_empty",
+      "kind" : "SidebarRow",
+      "label" : "Progress & Gauges"
+    },
+    {
+      "frame" : {
+        "height" : 37,
+        "width" : 255.5,
+        "x" : 32,
+        "y" : 495
+      },
+      "id" : "sidebar_row_07_presentations",
+      "kind" : "SidebarRow",
+      "label" : "Sheets & Alerts"
+    },
+    {
+      "frame" : {
+        "height" : 498,
+        "width" : 474,
+        "x" : 340,
+        "y" : 672
+      },
+      "id" : "box_outline_hierarchy",
+      "kind" : "GroupBox",
+      "label" : "Expandable Outline Hierarchy"
+    },
+    {
+      "frame" : {
+        "height" : 434.69,
+        "width" : 442,
+        "x" : 356,
+        "y" : 719.31
+      },
+      "id" : "outline_list_workspace",
+      "kind" : "OutlineList",
+      "label" : "Workspace Hierarchy"
+    }
+  ],
+  "osVersion" : "Version 27.2 (Build 24B8117)",
+  "platform" : "iPadOS",
+  "safeAreaInsets" : {
+    "bottom" : 20,
+    "leading" : 0,
+    "top" : 32,
+    "trailing" : 0
+  },
+  "scaleFactor" : 2,
+  "screenId" : "05_collections",
+  "screenTitle" : "Collections & Tables",
+  "viewportPoints" : {
+    "height" : 1210,
+    "width" : 834,
+    "x" : 0,
+    "y" : 0
+  }
+}

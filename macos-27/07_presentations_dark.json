@@ -1,0 +1,263 @@
+{
+  "appearance" : "dark",
+  "deviceName" : "macOS Desktop Window (1120×760 @2x)",
+  "elements" : [
+    {
+      "frame" : {
+        "height" : 36,
+        "width" : 37,
+        "x" : 942,
+        "y" : 8
+      },
+      "id" : "toolbar_filter_button",
+      "kind" : "ToolbarButton",
+      "label" : "Filter"
+    },
+    {
+      "frame" : {
+        "height" : 36,
+        "width" : 37,
+        "x" : 979,
+        "y" : 8
+      },
+      "id" : "toolbar_share_button",
+      "kind" : "ToolbarButton",
+      "label" : "Share"
+    },
+    {
+      "frame" : {
+        "height" : 622,
+        "width" : 250,
+        "x" : 0,
+        "y" : 52
+      },
+      "id" : "navigation_sidebar",
+      "kind" : "Sidebar"
+    },
+    {
+      "frame" : {
+        "height" : 622,
+        "width" : 774,
+        "x" : 250,
+        "y" : 52
+      },
+      "id" : "navigation_detail",
+      "kind" : "DetailColumn",
+      "label" : "Sheets & Alerts"
+    },
+    {
+      "frame" : {
+        "height" : 622,
+        "width" : 774,
+        "x" : 250,
+        "y" : 52
+      },
+      "id" : "presentations_scroll",
+      "kind" : "ScrollView"
+    },
+    {
+      "frame" : {
+        "height" : 83.12,
+        "width" : 734,
+        "x" : 270,
+        "y" : 72
+      },
+      "id" : "box_presentation_triggers",
+      "kind" : "GroupBox",
+      "label" : "Interactive Presentation Triggers"
+    },
+    {
+      "frame" : {
+        "height" : 33.08,
+        "width" : 214,
+        "x" : 16,
+        "y" : 75.46
+      },
+      "id" : "sidebar_row_01_liquid_glass",
+      "kind" : "SidebarRow",
+      "label" : "Liquid Glass"
+    },
+    {
+      "frame" : {
+        "height" : 33.08,
+        "width" : 214,
+        "x" : 16,
+        "y" : 117.46
+      },
+      "id" : "sidebar_row_02_system_settings",
+      "kind" : "SidebarRow",
+      "label" : "System Settings"
+    },
+    {
+      "frame" : {
+        "height" : 24,
+        "width" : 110,
+        "x" : 275,
+        "y" : 126.12
+      },
+      "id" : "btn_trigger_sheet",
+      "kind" : "Button",
+      "label" : "Present Sheet"
+    },
+    {
+      "frame" : {
+        "height" : 24,
+        "width" : 111,
+        "x" : 397,
+        "y" : 126.12
+      },
+      "id" : "btn_trigger_popover",
+      "kind" : "Button",
+      "label" : "Show Popover"
+    },
+    {
+      "frame" : {
+        "height" : 24,
+        "width" : 100,
+        "x" : 520,
+        "y" : 126.12
+      },
+      "id" : "btn_trigger_alert",
+      "kind" : "Button",
+      "label" : "Critical Alert"
+    },
+    {
+      "frame" : {
+        "height" : 24,
+        "width" : 103,
+        "x" : 632,
+        "y" : 126.12
+      },
+      "id" : "btn_trigger_confirmation",
+      "kind" : "Button",
+      "label" : "Confirmation"
+    },
+    {
+      "frame" : {
+        "height" : 24,
+        "width" : 82,
+        "x" : 747,
+        "y" : 126.12
+      },
+      "id" : "btn_trigger_inspector",
+      "kind" : "Button",
+      "label" : "Inspector"
+    },
+    {
+      "frame" : {
+        "height" : 31.08,
+        "width" : 218,
+        "x" : 16,
+        "y" : 159.46
+      },
+      "id" : "sidebar_row_03_controls_and_menus",
+      "kind" : "SidebarRow",
+      "label" : "Controls & Menus"
+    },
+    {
+      "frame" : {
+        "height" : 191,
+        "width" : 734,
+        "x" : 270,
+        "y" : 175.12
+      },
+      "id" : "box_sheet_specimen",
+      "kind" : "GroupBox",
+      "label" : "Sheet Chrome & Detent Handle Specimen"
+    },
+    {
+      "frame" : {
+        "height" : 164,
+        "width" : 724,
+        "x" : 275,
+        "y" : 197.12
+      },
+      "id" : "sheet_anatomy_specimen",
+      "kind" : "SheetSpecimen",
+      "label" : "New Capture Profile"
+    },
+    {
+      "frame" : {
+        "height" : 32.08,
+        "width" : 216,
+        "x" : 16,
+        "y" : 199.46
+      },
+      "id" : "sidebar_row_04_search_and_inputs",
+      "kind" : "SidebarRow",
+      "label" : "Search & Inputs"
+    },
+    {
+      "frame" : {
+        "height" : 32.08,
+        "width" : 215,
+        "x" : 16,
+        "y" : 240.46
+      },
+      "id" : "sidebar_row_05_collections",
+      "kind" : "SidebarRow",
+      "label" : "Collections & Tables"
+    },
+    {
+      "frame" : {
+        "height" : 32.08,
+        "width" : 217,
+        "x" : 16,
+        "y" : 281.46
+      },
+      "id" : "sidebar_row_06_indicators_and_empty",
+      "kind" : "SidebarRow",
+      "label" : "Progress & Gauges"
+    },
+    {
+      "frame" : {
+        "height" : 35.08,
+        "width" : 215,
+        "x" : 16,
+        "y" : 322.46
+      },
+      "id" : "sidebar_row_07_presentations",
+      "kind" : "SidebarRow",
+      "label" : "Sheets & Alerts"
+    },
+    {
+      "frame" : {
+        "height" : 265.12,
+        "width" : 734,
+        "x" : 270,
+        "y" : 386.12
+      },
+      "id" : "box_alert_specimen",
+      "kind" : "GroupBox",
+      "label" : "Critical Alert & Suppression Specimen"
+    },
+    {
+      "frame" : {
+        "height" : 222,
+        "width" : 340,
+        "x" : 467,
+        "y" : 416.25
+      },
+      "id" : "alert_anatomy_specimen",
+      "kind" : "AlertSpecimen",
+      "label" : "Delete Cached Golden Captures?"
+    }
+  ],
+  "osVersion" : "Version 27.0.1 (Build 26A434)",
+  "platform" : "macOS",
+  "safeAreaInsets" : {
+    "bottom" : 0,
+    "leading" : 0,
+    "top" : 0,
+    "trailing" : 0
+  },
+  "scaleFactor" : 2,
+  "screenId" : "07_presentations",
+  "screenTitle" : "Sheets & Alerts",
+  "viewportPoints" : {
+    "height" : 674,
+    "width" : 1024,
+    "x" : 0,
+    "y" : 0
+  }
+}

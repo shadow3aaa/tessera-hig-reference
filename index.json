@@ -1,0 +1,320 @@
+{
+  "generatedAtUtc": "2026-12-23T11:04:18.267576+00:00",
+  "targets": {
+    "ios-27-iphone": {
+      "designTokens": "ios-27-iphone/design_tokens.json",
+      "deviceName": "iPhone 18 Pro",
+      "label": "iOS 27 iPhone (@3x)",
+      "screens": [
+        {
+          "darkJson": "ios-27-iphone/01_liquid_glass_dark.json",
+          "darkPng": "ios-27-iphone/01_liquid_glass_dark.png",
+          "deviceName": "iPhone 18 Pro",
+          "lightJson": "ios-27-iphone/01_liquid_glass_light.json",
+          "lightPng": "ios-27-iphone/01_liquid_glass_light.png",
+          "measuredElements": 16,
+          "pixelSize": {
+            "height": 2622,
+            "width": 1206
+          },
+          "screenId": "01_liquid_glass",
+          "title": "01 \u00b7 Liquid Glass"
+        },
+        {
+          "darkJson": "ios-27-iphone/02_system_settings_dark.json",
+          "darkPng": "ios-27-iphone/02_system_settings_dark.png",
+          "deviceName": "iPhone 18 Pro",
+          "lightJson": "ios-27-iphone/02_system_settings_light.json",
+          "lightPng": "ios-27-iphone/02_system_settings_light.png",
+          "measuredElements": 25,
+          "pixelSize": {
+            "height": 2622,
+            "width": 1206
+          },
+          "screenId": "02_system_settings",
+          "title": "02 \u00b7 System Settings"
+        },
+        {
+          "darkJson": "ios-27-iphone/03_controls_and_menus_dark.json",
+          "darkPng": "ios-27-iphone/03_controls_and_menus_dark.png",
+          "deviceName": "iPhone 18 Pro",
+          "lightJson": "ios-27-iphone/03_controls_and_menus_light.json",
+          "lightPng": "ios-27-iphone/03_controls_and_menus_light.png",
+          "measuredElements": 40,
+          "pixelSize": {
+            "height": 2622,
+            "width": 1206
+          },
+          "screenId": "03_controls_and_menus",
+          "title": "03 \u00b7 Controls & Menus"
+        },
+        {
+          "darkJson": "ios-27-iphone/04_search_and_inputs_dark.json",
+          "darkPng": "ios-27-iphone/04_search_and_inputs_dark.png",
+          "deviceName": "iPhone 18 Pro",
+          "lightJson": "ios-27-iphone/04_search_and_inputs_light.json",
+          "lightPng": "ios-27-iphone/04_search_and_inputs_light.png",
+          "measuredElements": 50,
+          "pixelSize": {
+            "height": 2622,
+            "width": 1206
+          },
+          "screenId": "04_search_and_inputs",
+          "title": "04 \u00b7 Search & Inputs"
+        },
+        {
+          "darkJson": "ios-27-iphone/05_collections_dark.json",
+          "darkPng": "ios-27-iphone/05_collections_dark.png",
+          "deviceName": "iPhone 18 Pro",
+          "lightJson": "ios-27-iphone/05_collections_light.json",
+          "lightPng": "ios-27-iphone/05_collections_light.png",
+          "measuredElements": 56,
+          "pixelSize": {
+            "height": 2622,
+            "width": 1206
+          },
+          "screenId": "05_collections",
+          "title": "05 \u00b7 Collections & Tables"
+        },
+        {
+          "darkJson": "ios-27-iphone/06_indicators_and_empty_dark.json",
+          "darkPng": "ios-27-iphone/06_indicators_and_empty_dark.png",
+          "deviceName": "iPhone 18 Pro",
+          "lightJson": "ios-27-iphone/06_indicators_and_empty_light.json",
+          "lightPng": "ios-27-iphone/06_indicators_and_empty_light.png",
+          "measuredElements": 56,
+          "pixelSize": {
+            "height": 2622,
+            "width": 1206
+          },
+          "screenId": "06_indicators_and_empty",
+          "title": "06 \u00b7 Progress & Gauges"
+        },
+        {
+          "darkJson": "ios-27-iphone/07_presentations_dark.json",
+          "darkPng": "ios-27-iphone/07_presentations_dark.png",
+          "deviceName": "iPhone 18 Pro",
+          "lightJson": "ios-27-iphone/07_presentations_light.json",
+          "lightPng": "ios-27-iphone/07_presentations_light.png",
+          "measuredElements": 56,
+          "pixelSize": {
+            "height": 2622,
+            "width": 1206
+          },
+          "screenId": "07_presentations",
+          "title": "07 \u00b7 Sheets & Alerts"
+        }
+      ]
+    },
+    "ipados-27-ipad": {
+      "designTokens": "ipados-27-ipad/design_tokens.json",
+      "deviceName": "iPad Pro 11-inch (M5)",
+      "label": "iPadOS 27 iPad (@2x)",
+      "screens": [
+        {
+          "darkJson": "ipados-27-ipad/01_liquid_glass_dark.json",
+          "darkPng": "ipados-27-ipad/01_liquid_glass_dark.png",
+          "deviceName": "iPad Pro 11-inch (M5)",
+          "lightJson": "ipados-27-ipad/01_liquid_glass_light.json",
+          "lightPng": "ipados-27-ipad/01_liquid_glass_light.png",
+          "measuredElements": 25,
+          "pixelSize": {
+            "height": 2420,
+            "width": 1668
+          },
+          "screenId": "01_liquid_glass",
+          "title": "01 \u00b7 Liquid Glass"
+        },
+        {
+          "darkJson": "ipados-27-ipad/02_system_settings_dark.json",
+          "darkPng": "ipados-27-ipad/02_system_settings_dark.png",
+          "deviceName": "iPad Pro 11-inch (M5)",
+          "lightJson": "ipados-27-ipad/02_system_settings_light.json",
+          "lightPng": "ipados-27-ipad/02_system_settings_light.png",
+          "measuredElements": 25,
+          "pixelSize": {
+            "height": 2420,
+            "width": 1668
+          },
+          "screenId": "02_system_settings",
+          "title": "02 \u00b7 System Settings"
+        },
+        {
+          "darkJson": "ipados-27-ipad/03_controls_and_menus_dark.json",
+          "darkPng": "ipados-27-ipad/03_controls_and_menus_dark.png",
+          "deviceName": "iPad Pro 11-inch (M5)",
+          "lightJson": "ipados-27-ipad/03_controls_and_menus_light.json",
+          "lightPng": "ipados-27-ipad/03_controls_and_menus_light.png",
+          "measuredElements": 26,
+          "pixelSize": {
+            "height": 2420,
+            "width": 1668
+          },
+          "screenId": "03_controls_and_menus",
+          "title": "03 \u00b7 Controls & Menus"
+        },
+        {
+          "darkJson": "ipados-27-ipad/04_search_and_inputs_dark.json",
+          "darkPng": "ipados-27-ipad/04_search_and_inputs_dark.png",
+          "deviceName": "iPad Pro 11-inch (M5)",
+          "lightJson": "ipados-27-ipad/04_search_and_inputs_light.json",
+          "lightPng": "ipados-27-ipad/04_search_and_inputs_light.png",
+          "measuredElements": 21,
+          "pixelSize": {
+            "height": 2420,
+            "width": 1668
+          },
+          "screenId": "04_search_and_inputs",
+          "title": "04 \u00b7 Search & Inputs"
+        },
+        {
+          "darkJson": "ipados-27-ipad/05_collections_dark.json",
+          "darkPng": "ipados-27-ipad/05_collections_dark.png",
+          "deviceName": "iPad Pro 11-inch (M5)",
+          "lightJson": "ipados-27-ipad/05_collections_light.json",
+          "lightPng": "ipados-27-ipad/05_collections_light.png",
+          "measuredElements": 15,
+          "pixelSize": {
+            "height": 2420,
+            "width": 1668
+          },
+          "screenId": "05_collections",
+          "title": "05 \u00b7 Collections & Tables"
+        },
+        {
+          "darkJson": "ipados-27-ipad/06_indicators_and_empty_dark.json",
+          "darkPng": "ipados-27-ipad/06_indicators_and_empty_dark.png",
+          "deviceName": "iPad Pro 11-inch (M5)",
+          "lightJson": "ipados-27-ipad/06_indicators_and_empty_light.json",
+          "lightPng": "ipados-27-ipad/06_indicators_and_empty_light.png",
+          "measuredElements": 22,
+          "pixelSize": {
+            "height": 2420,
+            "width": 1668
+          },
+          "screenId": "06_indicators_and_empty",
+          "title": "06 \u00b7 Progress & Gauges"
+        },
+        {
+          "darkJson": "ipados-27-ipad/07_presentations_dark.json",
+          "darkPng": "ipados-27-ipad/07_presentations_dark.png",
+          "deviceName": "iPad Pro 11-inch (M5)",
+          "lightJson": "ipados-27-ipad/07_presentations_light.json",
+          "lightPng": "ipados-27-ipad/07_presentations_light.png",
+          "measuredElements": 17,
+          "pixelSize": {
+            "height": 2420,
+            "width": 1668
+          },
+          "screenId": "07_presentations",
+          "title": "07 \u00b7 Sheets & Alerts"
+        }
+      ]
+    },
+    "macos-27": {
+      "designTokens": "macos-27/design_tokens.json",
+      "deviceName": "macOS Desktop Window (1120\u00d7760 @2x)",
+      "label": "macOS 27 Desktop Window (@2x)",
+      "screens": [
+        {
+          "darkJson": "macos-27/01_liquid_glass_dark.json",
+          "darkPng": "macos-27/01_liquid_glass_dark.png",
+          "deviceName": "macOS Desktop Window (1120\u00d7760 @2x)",
+          "lightJson": "macos-27/01_liquid_glass_light.json",
+          "lightPng": "macos-27/01_liquid_glass_light.png",
+          "measuredElements": 25,
+          "pixelSize": {
+            "height": 1348,
+            "width": 2048
+          },
+          "screenId": "01_liquid_glass",
+          "title": "01 \u00b7 Liquid Glass"
+        },
+        {
+          "darkJson": "macos-27/02_system_settings_dark.json",
+          "darkPng": "macos-27/02_system_settings_dark.png",
+          "deviceName": "macOS Desktop Window (1120\u00d7760 @2x)",
+          "lightJson": "macos-27/02_system_settings_light.json",
+          "lightPng": "macos-27/02_system_settings_light.png",
+          "measuredElements": 25,
+          "pixelSize": {
+            "height": 1348,
+            "width": 2048
+          },
+          "screenId": "02_system_settings",
+          "title": "02 \u00b7 System Settings"
+        },
+        {
+          "darkJson": "macos-27/03_controls_and_menus_dark.json",
+          "darkPng": "macos-27/03_controls_and_menus_dark.png",
+          "deviceName": "macOS Desktop Window (1120\u00d7760 @2x)",
+          "lightJson": "macos-27/03_controls_and_menus_light.json",
+          "lightPng": "macos-27/03_controls_and_menus_light.png",
+          "measuredElements": 35,
+          "pixelSize": {
+            "height": 1348,
+            "width": 2048
+          },
+          "screenId": "03_controls_and_menus",
+          "title": "03 \u00b7 Controls & Menus"
+        },
+        {
+          "darkJson": "macos-27/04_search_and_inputs_dark.json",
+          "darkPng": "macos-27/04_search_and_inputs_dark.png",
+          "deviceName": "macOS Desktop Window (1120\u00d7760 @2x)",
+          "lightJson": "macos-27/04_search_and_inputs_light.json",
+          "lightPng": "macos-27/04_search_and_inputs_light.png",
+          "measuredElements": 21,
+          "pixelSize": {
+            "height": 1348,
+            "width": 2048
+          },
+          "screenId": "04_search_and_inputs",
+          "title": "04 \u00b7 Search & Inputs"
+        },
+        {
+          "darkJson": "macos-27/05_collections_dark.json",
+          "darkPng": "macos-27/05_collections_dark.png",
+          "deviceName": "macOS Desktop Window (1120\u00d7760 @2x)",
+          "lightJson": "macos-27/05_collections_light.json",
+          "lightPng": "macos-27/05_collections_light.png",
+          "measuredElements": 15,
+          "pixelSize": {
+            "height": 1348,
+            "width": 2048
+          },
+          "screenId": "05_collections",
+          "title": "05 \u00b7 Collections & Tables"
+        },
+        {
+          "darkJson": "macos-27/06_indicators_and_empty_dark.json",
+          "darkPng": "macos-27/06_indicators_and_empty_dark.png",
+          "deviceName": "macOS Desktop Window (1120\u00d7760 @2x)",
+          "lightJson": "macos-27/06_indicators_and_empty_light.json",
+          "lightPng": "macos-27/06_indicators_and_empty_light.png",
+          "measuredElements": 22,
+          "pixelSize": {
+            "height": 1348,
+            "width": 2048
+          },
+          "screenId": "06_indicators_and_empty",
+          "title": "06 \u00b7 Progress & Gauges"
+        },
+        {
+          "darkJson": "macos-27/07_presentations_dark.json",
+          "darkPng": "macos-27/07_presentations_dark.png",
+          "deviceName": "macOS Desktop Window (1120\u00d7760 @2x)",
+          "lightJson": "macos-27/07_presentations_light.json",
+          "lightPng": "macos-27/07_presentations_light.png",
+          "measuredElements": 22,
+          "pixelSize": {
+            "height": 1348,
+            "width": 2048
+          },
+          "screenId": "07_presentations",
+          "title": "07 \u00b7 Sheets & Alerts"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,251 @@
+{
+  "appearance" : "light",
+  "deviceName" : "macOS Desktop Window (1120×760 @2x)",
+  "elements" : [
+    {
+      "frame" : {
+        "height" : 36,
+        "width" : 37,
+        "x" : 609,
+        "y" : 8
+      },
+      "id" : "toolbar_filter_button",
+      "kind" : "ToolbarButton",
+      "label" : "Filter"
+    },
+    {
+      "frame" : {
+        "height" : 36,
+        "width" : 37,
+        "x" : 646,
+        "y" : 8
+      },
+      "id" : "toolbar_share_button",
+      "kind" : "ToolbarButton",
+      "label" : "Share"
+    },
+    {
+      "frame" : {
+        "height" : 622,
+        "width" : 250,
+        "x" : 0,
+        "y" : 52
+      },
+      "id" : "navigation_sidebar",
+      "kind" : "Sidebar"
+    },
+    {
+      "frame" : {
+        "height" : 622,
+        "width" : 774,
+        "x" : 250,
+        "y" : 52
+      },
+      "id" : "inputs_scroll",
+      "kind" : "ScrollView"
+    },
+    {
+      "frame" : {
+        "height" : 622,
+        "width" : 774,
+        "x" : 250,
+        "y" : 52
+      },
+      "id" : "navigation_detail",
+      "kind" : "DetailColumn",
+      "label" : "Search & Inputs"
+    },
+    {
+      "frame" : {
+        "height" : 155,
+        "width" : 717,
+        "x" : 270,
+        "y" : 72
+      },
+      "id" : "box_search_tokens",
+      "kind" : "GroupBox",
+      "label" : "Search Tokens & Matching Symbols"
+    },
+    {
+      "frame" : {
+        "height" : 33.08,
+        "width" : 214,
+        "x" : 16,
+        "y" : 75.46
+      },
+      "id" : "sidebar_row_01_liquid_glass",
+      "kind" : "SidebarRow",
+      "label" : "Liquid Glass"
+    },
+    {
+      "frame" : {
+        "height" : 25,
+        "width" : 707,
+        "x" : 275,
+        "y" : 98
+      },
+      "id" : "search_token_bar",
+      "kind" : "TokenRow"
+    },
+    {
+      "frame" : {
+        "height" : 33.08,
+        "width" : 214,
+        "x" : 16,
+        "y" : 117.46
+      },
+      "id" : "sidebar_row_02_system_settings",
+      "kind" : "SidebarRow",
+      "label" : "System Settings"
+    },
+    {
+      "frame" : {
+        "height" : 31.08,
+        "width" : 218,
+        "x" : 16,
+        "y" : 159.46
+      },
+      "id" : "sidebar_row_03_controls_and_menus",
+      "kind" : "SidebarRow",
+      "label" : "Controls & Menus"
+    },
+    {
+      "frame" : {
+        "height" : 32.08,
+        "width" : 215,
+        "x" : 16,
+        "y" : 199.46
+      },
+      "id" : "sidebar_row_04_search_and_inputs",
+      "kind" : "SidebarRow",
+      "label" : "Search & Inputs"
+    },
+    {
+      "frame" : {
+        "height" : 32.08,
+        "width" : 215,
+        "x" : 16,
+        "y" : 240.46
+      },
+      "id" : "sidebar_row_05_collections",
+      "kind" : "SidebarRow",
+      "label" : "Collections & Tables"
+    },
+    {
+      "frame" : {
+        "height" : 245.12,
+        "width" : 717,
+        "x" : 270,
+        "y" : 247
+      },
+      "id" : "box_text_fields",
+      "kind" : "GroupBox",
+      "label" : "Text Fields & Secure Inputs"
+    },
+    {
+      "frame" : {
+        "height" : 32.08,
+        "width" : 217,
+        "x" : 16,
+        "y" : 281.46
+      },
+      "id" : "sidebar_row_06_indicators_and_empty",
+      "kind" : "SidebarRow",
+      "label" : "Progress & Gauges"
+    },
+    {
+      "frame" : {
+        "height" : 24,
+        "width" : 707,
+        "x" : 275,
+        "y" : 292.12
+      },
+      "id" : "textfield_project_title",
+      "kind" : "TextField",
+      "label" : "Project Name"
+    },
+    {
+      "frame" : {
+        "height" : 35.08,
+        "width" : 213,
+        "x" : 16,
+        "y" : 322.46
+      },
+      "id" : "sidebar_row_07_presentations",
+      "kind" : "SidebarRow",
+      "label" : "Sheets & Alerts"
+    },
+    {
+      "frame" : {
+        "height" : 24,
+        "width" : 707,
+        "x" : 275,
+        "y" : 349.12
+      },
+      "id" : "textfield_bundle_id",
+      "kind" : "TextField",
+      "label" : "Bundle Identifier"
+    },
+    {
+      "frame" : {
+        "height" : 24,
+        "width" : 707,
+        "x" : 275,
+        "y" : 406.12
+      },
+      "id" : "textfield_placeholder",
+      "kind" : "TextField",
+      "label" : "Optional Tagline"
+    },
+    {
+      "frame" : {
+        "height" : 24,
+        "width" : 707,
+        "x" : 275,
+        "y" : 463.12
+      },
+      "id" : "securefield_token",
+      "kind" : "SecureField",
+      "label" : "Signing Token"
+    },
+    {
+      "frame" : {
+        "height" : 176.12,
+        "width" : 717,
+        "x" : 270,
+        "y" : 512.12
+      },
+      "id" : "box_text_editor",
+      "kind" : "GroupBox",
+      "label" : "Multiline Text Editor"
+    },
+    {
+      "frame" : {
+        "height" : 124,
+        "width" : 707,
+        "x" : 275,
+        "y" : 538.25
+      },
+      "id" : "texteditor_release_notes",
+      "kind" : "TextEditor",
+      "label" : "Release Notes"
+    }
+  ],
+  "osVersion" : "Version 27.0.1 (Build 26A434)",
+  "platform" : "macOS",
+  "safeAreaInsets" : {
+    "bottom" : 0,
+    "leading" : 0,
+    "top" : 0,
+    "trailing" : 0
+  },
+  "scaleFactor" : 2,
+  "screenId" : "04_search_and_inputs",
+  "screenTitle" : "Search & Inputs",
+  "viewportPoints" : {
+    "height" : 674,
+    "width" : 1024,
+    "x" : 0,
+    "y" : 0
+  }
+}

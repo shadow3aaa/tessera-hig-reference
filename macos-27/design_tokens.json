@@ -1,0 +1,588 @@
+{
+  "colors" : [
+    {
+      "dark" : {
+        "a" : 0.8471,
+        "b" : 1,
+        "g" : 1,
+        "hex" : "#FFFFFFD8",
+        "r" : 1
+      },
+      "light" : {
+        "a" : 0.8471,
+        "b" : 0,
+        "g" : 0,
+        "hex" : "#000000D8",
+        "r" : 0
+      },
+      "name" : "labelColor"
+    },
+    {
+      "dark" : {
+        "a" : 0.549,
+        "b" : 1,
+        "g" : 1,
+        "hex" : "#FFFFFF8C",
+        "r" : 1
+      },
+      "light" : {
+        "a" : 0.498,
+        "b" : 0,
+        "g" : 0,
+        "hex" : "#0000007F",
+        "r" : 0
+      },
+      "name" : "secondaryLabelColor"
+    },
+    {
+      "dark" : {
+        "a" : 0.2471,
+        "b" : 1,
+        "g" : 1,
+        "hex" : "#FFFFFF3F",
+        "r" : 1
+      },
+      "light" : {
+        "a" : 0.2588,
+        "b" : 0,
+        "g" : 0,
+        "hex" : "#00000042",
+        "r" : 0
+      },
+      "name" : "tertiaryLabelColor"
+    },
+    {
+      "dark" : {
+        "a" : 0.098,
+        "b" : 1,
+        "g" : 1,
+        "hex" : "#FFFFFF19",
+        "r" : 1
+      },
+      "light" : {
+        "a" : 0.098,
+        "b" : 0,
+        "g" : 0,
+        "hex" : "#00000019",
+        "r" : 0
+      },
+      "name" : "quaternaryLabelColor"
+    },
+    {
+      "dark" : {
+        "a" : 0.549,
+        "b" : 1,
+        "g" : 1,
+        "hex" : "#FFFFFF8C",
+        "r" : 1
+      },
+      "light" : {
+        "a" : 0.498,
+        "b" : 0,
+        "g" : 0,
+        "hex" : "#0000007F",
+        "r" : 0
+      },
+      "name" : "placeholderTextColor"
+    },
+    {
+      "dark" : {
+        "a" : 0.098,
+        "b" : 1,
+        "g" : 1,
+        "hex" : "#FFFFFF19",
+        "r" : 1
+      },
+      "light" : {
+        "a" : 0.098,
+        "b" : 0,
+        "g" : 0,
+        "hex" : "#00000019",
+        "r" : 0
+      },
+      "name" : "separatorColor"
+    },
+    {
+      "dark" : {
+        "a" : 1,
+        "b" : 1,
+        "g" : 0.6118,
+        "hex" : "#419CFFFF",
+        "r" : 0.2549
+      },
+      "light" : {
+        "a" : 1,
+        "b" : 0.8549,
+        "g" : 0.4078,
+        "hex" : "#0068DAFF",
+        "r" : 0
+      },
+      "name" : "linkColor"
+    },
+    {
+      "dark" : {
+        "a" : 1,
+        "b" : 0.1176,
+        "g" : 0.1176,
+        "hex" : "#1E1E1EFF",
+        "r" : 0.1176
+      },
+      "light" : {
+        "a" : 1,
+        "b" : 1,
+        "g" : 1,
+        "hex" : "#FFFFFFFF",
+        "r" : 1
+      },
+      "name" : "windowBackgroundColor"
+    },
+    {
+      "dark" : {
+        "a" : 1,
+        "b" : 0.1569,
+        "g" : 0.1569,
+        "hex" : "#282828FF",
+        "r" : 0.1569
+      },
+      "light" : {
+        "a" : 1,
+        "b" : 0.9647,
+        "g" : 0.9647,
+        "hex" : "#F6F6F6FF",
+        "r" : 0.9647
+      },
+      "name" : "underPageBackgroundColor"
+    },
+    {
+      "dark" : {
+        "a" : 1,
+        "b" : 0.1176,
+        "g" : 0.1176,
+        "hex" : "#1E1E1EFF",
+        "r" : 0.1176
+      },
+      "light" : {
+        "a" : 1,
+        "b" : 1,
+        "g" : 1,
+        "hex" : "#FFFFFFFF",
+        "r" : 1
+      },
+      "name" : "controlBackgroundColor"
+    },
+    {
+      "dark" : {
+        "a" : 0.2471,
+        "b" : 1,
+        "g" : 1,
+        "hex" : "#FFFFFF3F",
+        "r" : 1
+      },
+      "light" : {
+        "a" : 1,
+        "b" : 1,
+        "g" : 1,
+        "hex" : "#FFFFFFFF",
+        "r" : 1
+      },
+      "name" : "controlColor"
+    },
+    {
+      "dark" : {
+        "a" : 0.8471,
+        "b" : 1,
+        "g" : 1,
+        "hex" : "#FFFFFFD8",
+        "r" : 1
+      },
+      "light" : {
+        "a" : 0.8471,
+        "b" : 0,
+        "g" : 0,
+        "hex" : "#000000D8",
+        "r" : 0
+      },
+      "name" : "controlTextColor"
+    },
+    {
+      "dark" : {
+        "a" : 0.2471,
+        "b" : 1,
+        "g" : 1,
+        "hex" : "#FFFFFF3F",
+        "r" : 1
+      },
+      "light" : {
+        "a" : 0.2471,
+        "b" : 0,
+        "g" : 0,
+        "hex" : "#0000003F",
+        "r" : 0
+      },
+      "name" : "disabledControlTextColor"
+    },
+    {
+      "dark" : {
+        "a" : 1,
+        "b" : 0.8196,
+        "g" : 0.349,
+        "hex" : "#0059D1FF",
+        "r" : 0
+      },
+      "light" : {
+        "a" : 1,
+        "b" : 0.8824,
+        "g" : 0.3922,
+        "hex" : "#0064E1FF",
+        "r" : 0
+      },
+      "name" : "selectedContentBackgroundColor"
+    },
+    {
+      "dark" : {
+        "a" : 1,
+        "b" : 0.2745,
+        "g" : 0.2745,
+        "hex" : "#464646FF",
+        "r" : 0.2745
+      },
+      "light" : {
+        "a" : 1,
+        "b" : 0.8627,
+        "g" : 0.8627,
+        "hex" : "#DCDCDCFF",
+        "r" : 0.8627
+      },
+      "name" : "unemphasizedSelectedContentBackgroundColor"
+    },
+    {
+      "dark" : {
+        "a" : 1,
+        "b" : 1,
+        "g" : 0.4784,
+        "hex" : "#007AFFFF",
+        "r" : 0
+      },
+      "light" : {
+        "a" : 1,
+        "b" : 1,
+        "g" : 0.4784,
+        "hex" : "#007AFFFF",
+        "r" : 0
+      },
+      "name" : "controlAccentColor"
+    },
+    {
+      "dark" : {
+        "a" : 0.498,
+        "b" : 1,
+        "g" : 0.6627,
+        "hex" : "#1AA9FF7F",
+        "r" : 0.102
+      },
+      "light" : {
+        "a" : 0.498,
+        "b" : 0.9569,
+        "g" : 0.4039,
+        "hex" : "#0067F47F",
+        "r" : 0
+      },
+      "name" : "keyboardFocusIndicatorColor"
+    },
+    {
+      "dark" : {
+        "a" : 1,
+        "b" : 1,
+        "g" : 0.5686,
+        "hex" : "#0091FFFF",
+        "r" : 0
+      },
+      "light" : {
+        "a" : 1,
+        "b" : 1,
+        "g" : 0.5333,
+        "hex" : "#0088FFFF",
+        "r" : 0
+      },
+      "name" : "systemBlue"
+    },
+    {
+      "dark" : {
+        "a" : 1,
+        "b" : 0.3451,
+        "g" : 0.8196,
+        "hex" : "#30D158FF",
+        "r" : 0.1882
+      },
+      "light" : {
+        "a" : 1,
+        "b" : 0.349,
+        "g" : 0.7804,
+        "hex" : "#34C759FF",
+        "r" : 0.2039
+      },
+      "name" : "systemGreen"
+    },
+    {
+      "dark" : {
+        "a" : 1,
+        "b" : 1,
+        "g" : 0.4863,
+        "hex" : "#6D7CFFFF",
+        "r" : 0.4275
+      },
+      "light" : {
+        "a" : 1,
+        "b" : 0.9608,
+        "g" : 0.3333,
+        "hex" : "#6155F5FF",
+        "r" : 0.3804
+      },
+      "name" : "systemIndigo"
+    },
+    {
+      "dark" : {
+        "a" : 1,
+        "b" : 0.1882,
+        "g" : 0.5725,
+        "hex" : "#FF9230FF",
+        "r" : 1
+      },
+      "light" : {
+        "a" : 1,
+        "b" : 0.1569,
+        "g" : 0.5529,
+        "hex" : "#FF8D28FF",
+        "r" : 1
+      },
+      "name" : "systemOrange"
+    },
+    {
+      "dark" : {
+        "a" : 1,
+        "b" : 0.3725,
+        "g" : 0.2157,
+        "hex" : "#FF375FFF",
+        "r" : 1
+      },
+      "light" : {
+        "a" : 1,
+        "b" : 0.3333,
+        "g" : 0.1765,
+        "hex" : "#FF2D55FF",
+        "r" : 1
+      },
+      "name" : "systemPink"
+    },
+    {
+      "dark" : {
+        "a" : 1,
+        "b" : 0.949,
+        "g" : 0.2039,
+        "hex" : "#DB34F2FF",
+        "r" : 0.8588
+      },
+      "light" : {
+        "a" : 1,
+        "b" : 0.8784,
+        "g" : 0.1882,
+        "hex" : "#CB30E0FF",
+        "r" : 0.7961
+      },
+      "name" : "systemPurple"
+    },
+    {
+      "dark" : {
+        "a" : 1,
+        "b" : 0.2706,
+        "g" : 0.2588,
+        "hex" : "#FF4245FF",
+        "r" : 1
+      },
+      "light" : {
+        "a" : 1,
+        "b" : 0.2353,
+        "g" : 0.2196,
+        "hex" : "#FF383CFF",
+        "r" : 1
+      },
+      "name" : "systemRed"
+    },
+    {
+      "dark" : {
+        "a" : 1,
+        "b" : 0.8784,
+        "g" : 0.8235,
+        "hex" : "#00D2E0FF",
+        "r" : 0
+      },
+      "light" : {
+        "a" : 1,
+        "b" : 0.8157,
+        "g" : 0.7647,
+        "hex" : "#00C3D0FF",
+        "r" : 0
+      },
+      "name" : "systemTeal"
+    },
+    {
+      "dark" : {
+        "a" : 1,
+        "b" : 0,
+        "g" : 0.8392,
+        "hex" : "#FFD600FF",
+        "r" : 1
+      },
+      "light" : {
+        "a" : 1,
+        "b" : 0,
+        "g" : 0.8,
+        "hex" : "#FFCC00FF",
+        "r" : 1
+      },
+      "name" : "systemYellow"
+    },
+    {
+      "dark" : {
+        "a" : 1,
+        "b" : 0.6157,
+        "g" : 0.5961,
+        "hex" : "#98989DFF",
+        "r" : 0.5961
+      },
+      "light" : {
+        "a" : 1,
+        "b" : 0.5765,
+        "g" : 0.5569,
+        "hex" : "#8E8E93FF",
+        "r" : 0.5569
+      },
+      "name" : "systemGray"
+    }
+  ],
+  "osVersion" : "Version 27.0.1 (Build 26A434)",
+  "platform" : "macOS",
+  "typography" : [
+    {
+      "ascender" : 25.14,
+      "capHeight" : 18.32,
+      "descender" : -5.48,
+      "fontName" : ".SFNS-Regular",
+      "leading" : 1.38,
+      "lineHeight" : 32,
+      "pointSize" : 26,
+      "style" : "largeTitle",
+      "xHeight" : 13.24
+    },
+    {
+      "ascender" : 21.27,
+      "capHeight" : 15.5,
+      "descender" : -4.64,
+      "fontName" : ".SFNS-Regular",
+      "leading" : 0.09,
+      "lineHeight" : 26,
+      "pointSize" : 22,
+      "style" : "title1",
+      "xHeight" : 11.37
+    },
+    {
+      "ascender" : 16.44,
+      "capHeight" : 11.98,
+      "descender" : -3.59,
+      "fontName" : ".SFNS-Regular",
+      "leading" : 1.98,
+      "lineHeight" : 22,
+      "pointSize" : 17,
+      "style" : "title2",
+      "xHeight" : 8.95
+    },
+    {
+      "ascender" : 14.5,
+      "capHeight" : 10.57,
+      "descender" : -3.16,
+      "fontName" : ".SFNS-Regular",
+      "leading" : 2.33,
+      "lineHeight" : 20,
+      "pointSize" : 15,
+      "style" : "title3",
+      "xHeight" : 7.9
+    },
+    {
+      "ascender" : 12.57,
+      "capHeight" : 9.16,
+      "descender" : -2.74,
+      "fontName" : ".SFNS-Bold",
+      "leading" : 0.69,
+      "lineHeight" : 16,
+      "pointSize" : 13,
+      "style" : "headline",
+      "xHeight" : 6.99
+    },
+    {
+      "ascender" : 10.63,
+      "capHeight" : 7.75,
+      "descender" : -2.32,
+      "fontName" : ".SFNS-Regular",
+      "leading" : 1.04,
+      "lineHeight" : 14,
+      "pointSize" : 11,
+      "style" : "subheadline",
+      "xHeight" : 5.79
+    },
+    {
+      "ascender" : 12.57,
+      "capHeight" : 9.16,
+      "descender" : -2.74,
+      "fontName" : ".SFNS-Regular",
+      "leading" : 0.69,
+      "lineHeight" : 16,
+      "pointSize" : 13,
+      "style" : "body",
+      "xHeight" : 6.84
+    },
+    {
+      "ascender" : 11.6,
+      "capHeight" : 8.46,
+      "descender" : -2.53,
+      "fontName" : ".SFNS-Regular",
+      "leading" : 0.87,
+      "lineHeight" : 15,
+      "pointSize" : 12,
+      "style" : "callout",
+      "xHeight" : 6.32
+    },
+    {
+      "ascender" : 9.67,
+      "capHeight" : 7.05,
+      "descender" : -2.11,
+      "fontName" : ".SFNS-Regular",
+      "leading" : 1.22,
+      "lineHeight" : 13,
+      "pointSize" : 10,
+      "style" : "footnote",
+      "xHeight" : 5.26
+    },
+    {
+      "ascender" : 9.67,
+      "capHeight" : 7.05,
+      "descender" : -2.11,
+      "fontName" : ".SFNS-Regular",
+      "leading" : 1.22,
+      "lineHeight" : 13,
+      "pointSize" : 10,
+      "style" : "caption1",
+      "xHeight" : 5.26
+    },
+    {
+      "ascender" : 9.67,
+      "capHeight" : 7.05,
+      "descender" : -2.11,
+      "fontName" : ".SFNS-Medium",
+      "leading" : 1.22,
+      "lineHeight" : 13,
+      "pointSize" : 10,
+      "style" : "caption2",
+      "xHeight" : 5.3
+    }
+  ]
+}

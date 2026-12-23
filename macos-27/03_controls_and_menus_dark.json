@@ -1,0 +1,405 @@
+{
+  "appearance" : "dark",
+  "deviceName" : "macOS Desktop Window (1120×760 @2x)",
+  "elements" : [
+    {
+      "frame" : {
+        "height" : 36,
+        "width" : 37,
+        "x" : 942,
+        "y" : 8
+      },
+      "id" : "toolbar_filter_button",
+      "kind" : "ToolbarButton",
+      "label" : "Filter"
+    },
+    {
+      "frame" : {
+        "height" : 36,
+        "width" : 37,
+        "x" : 979,
+        "y" : 8
+      },
+      "id" : "toolbar_share_button",
+      "kind" : "ToolbarButton",
+      "label" : "Share"
+    },
+    {
+      "frame" : {
+        "height" : 622,
+        "width" : 250,
+        "x" : 0,
+        "y" : 52
+      },
+      "id" : "navigation_sidebar",
+      "kind" : "Sidebar"
+    },
+    {
+      "frame" : {
+        "height" : 622,
+        "width" : 774,
+        "x" : 250,
+        "y" : 52
+      },
+      "id" : "controls_scroll",
+      "kind" : "ScrollView"
+    },
+    {
+      "frame" : {
+        "height" : 622,
+        "width" : 774,
+        "x" : 250,
+        "y" : 52
+      },
+      "id" : "navigation_detail",
+      "kind" : "DetailColumn",
+      "label" : "Controls & Menus"
+    },
+    {
+      "frame" : {
+        "height" : 86.88,
+        "width" : 734,
+        "x" : 270,
+        "y" : 72
+      },
+      "id" : "box_button_hierarchy",
+      "kind" : "GroupBox",
+      "label" : "Button Styles & Semantic Roles"
+    },
+    {
+      "frame" : {
+        "height" : 33.08,
+        "width" : 214,
+        "x" : 16,
+        "y" : 75.46
+      },
+      "id" : "sidebar_row_01_liquid_glass",
+      "kind" : "SidebarRow",
+      "label" : "Liquid Glass"
+    },
+    {
+      "frame" : {
+        "height" : 33.08,
+        "width" : 214,
+        "x" : 16,
+        "y" : 117.46
+      },
+      "id" : "sidebar_row_02_system_settings",
+      "kind" : "SidebarRow",
+      "label" : "System Settings"
+    },
+    {
+      "frame" : {
+        "height" : 24,
+        "width" : 120,
+        "x" : 275,
+        "y" : 129.88
+      },
+      "id" : "btn_bordered_prominent",
+      "kind" : "Button",
+      "label" : "Publish Release"
+    },
+    {
+      "frame" : {
+        "height" : 24,
+        "width" : 88,
+        "x" : 407,
+        "y" : 129.88
+      },
+      "id" : "btn_bordered",
+      "kind" : "Button",
+      "label" : "Save Draft"
+    },
+    {
+      "frame" : {
+        "height" : 24,
+        "width" : 113,
+        "x" : 559,
+        "y" : 129.88
+      },
+      "id" : "btn_destructive",
+      "kind" : "Button",
+      "label" : "Delete Archive"
+    },
+    {
+      "frame" : {
+        "height" : 24,
+        "width" : 77,
+        "x" : 684,
+        "y" : 129.88
+      },
+      "id" : "btn_disabled",
+      "kind" : "Button",
+      "label" : "Disabled"
+    },
+    {
+      "frame" : {
+        "height" : 16,
+        "width" : 40,
+        "x" : 507,
+        "y" : 133.88
+      },
+      "id" : "btn_borderless",
+      "kind" : "Button",
+      "label" : "Revert"
+    },
+    {
+      "frame" : {
+        "height" : 31.08,
+        "width" : 218,
+        "x" : 16,
+        "y" : 159.46
+      },
+      "id" : "sidebar_row_03_controls_and_menus",
+      "kind" : "SidebarRow",
+      "label" : "Controls & Menus"
+    },
+    {
+      "frame" : {
+        "height" : 87,
+        "width" : 734,
+        "x" : 270,
+        "y" : 178.88
+      },
+      "id" : "box_control_sizes",
+      "kind" : "GroupBox",
+      "label" : "Control Size Scale"
+    },
+    {
+      "frame" : {
+        "height" : 32.08,
+        "width" : 216,
+        "x" : 16,
+        "y" : 199.46
+      },
+      "id" : "sidebar_row_04_search_and_inputs",
+      "kind" : "SidebarRow",
+      "label" : "Search & Inputs"
+    },
+    {
+      "frame" : {
+        "height" : 28,
+        "width" : 63,
+        "x" : 466,
+        "y" : 232.88
+      },
+      "id" : "btn_size_large",
+      "kind" : "Button",
+      "label" : "Large"
+    },
+    {
+      "frame" : {
+        "height" : 24,
+        "width" : 71,
+        "x" : 383,
+        "y" : 234.88
+      },
+      "id" : "btn_size_regular",
+      "kind" : "Button",
+      "label" : "Regular"
+    },
+    {
+      "frame" : {
+        "height" : 20,
+        "width" : 49,
+        "x" : 322,
+        "y" : 236.88
+      },
+      "id" : "btn_size_small",
+      "kind" : "Button",
+      "label" : "Small"
+    },
+    {
+      "frame" : {
+        "height" : 13,
+        "width" : 35,
+        "x" : 275,
+        "y" : 240.38
+      },
+      "id" : "btn_size_mini",
+      "kind" : "Button",
+      "label" : "Mini"
+    },
+    {
+      "frame" : {
+        "height" : 32.08,
+        "width" : 215,
+        "x" : 16,
+        "y" : 240.46
+      },
+      "id" : "sidebar_row_05_collections",
+      "kind" : "SidebarRow",
+      "label" : "Collections & Tables"
+    },
+    {
+      "frame" : {
+        "height" : 32.08,
+        "width" : 217,
+        "x" : 16,
+        "y" : 281.46
+      },
+      "id" : "sidebar_row_06_indicators_and_empty",
+      "kind" : "SidebarRow",
+      "label" : "Progress & Gauges"
+    },
+    {
+      "frame" : {
+        "height" : 55,
+        "width" : 734,
+        "x" : 270,
+        "y" : 285.88
+      },
+      "id" : "box_menus_control_groups",
+      "kind" : "GroupBox",
+      "label" : "Control Groups & Pull-Down Menus"
+    },
+    {
+      "frame" : {
+        "height" : 24,
+        "width" : 72,
+        "x" : 275,
+        "y" : 311.88
+      },
+      "id" : "control_group_nav",
+      "kind" : "ControlGroup",
+      "label" : "NavigationGroup"
+    },
+    {
+      "frame" : {
+        "height" : 24,
+        "width" : 150.5,
+        "x" : 363,
+        "y" : 311.88
+      },
+      "id" : "menu_sort",
+      "kind" : "Menu",
+      "label" : "Sort Menu"
+    },
+    {
+      "frame" : {
+        "height" : 24,
+        "width" : 24,
+        "x" : 529.5,
+        "y" : 311.88
+      },
+      "id" : "help_link_macos",
+      "kind" : "HelpLink"
+    },
+    {
+      "frame" : {
+        "height" : 35.08,
+        "width" : 213,
+        "x" : 16,
+        "y" : 322.46
+      },
+      "id" : "sidebar_row_07_presentations",
+      "kind" : "SidebarRow",
+      "label" : "Sheets & Alerts"
+    },
+    {
+      "frame" : {
+        "height" : 190.28,
+        "width" : 734,
+        "x" : 270,
+        "y" : 360.88
+      },
+      "id" : "box_choice_controls",
+      "kind" : "GroupBox",
+      "label" : "Toggles & Selection Pickers"
+    },
+    {
+      "frame" : {
+        "height" : 24,
+        "width" : 167,
+        "x" : 275,
+        "y" : 387
+      },
+      "id" : "toggle_switch_style",
+      "kind" : "SwitchToggle",
+      "label" : "Live Notifications"
+    },
+    {
+      "frame" : {
+        "height" : 24,
+        "width" : 72,
+        "x" : 458,
+        "y" : 387
+      },
+      "id" : "toggle_button_bold",
+      "kind" : "ButtonToggle",
+      "label" : "Bold"
+    },
+    {
+      "frame" : {
+        "height" : 24,
+        "width" : 72,
+        "x" : 546,
+        "y" : 387
+      },
+      "id" : "toggle_button_italic",
+      "kind" : "ButtonToggle",
+      "label" : "Italic"
+    },
+    {
+      "frame" : {
+        "height" : 24,
+        "width" : 286,
+        "x" : 275,
+        "y" : 427
+      },
+      "id" : "picker_alignment_segmented",
+      "kind" : "SegmentedPicker",
+      "label" : "Alignment"
+    },
+    {
+      "frame" : {
+        "height" : 61.26,
+        "width" : 198,
+        "x" : 463,
+        "y" : 484
+      },
+      "id" : "picker_radio_group",
+      "kind" : "RadioGroupPicker",
+      "label" : "Sort Direction"
+    },
+    {
+      "frame" : {
+        "height" : 16.08,
+        "width" : 156,
+        "x" : 275,
+        "y" : 506
+      },
+      "id" : "toggle_checkbox_desktop",
+      "kind" : "CheckboxToggle",
+      "label" : "Desktop & Workspace"
+    },
+    {
+      "frame" : {
+        "height" : 16.08,
+        "width" : 139,
+        "x" : 275,
+        "y" : 530.08
+      },
+      "id" : "toggle_checkbox_documents",
+      "kind" : "CheckboxToggle",
+      "label" : "Documents Archive"
+    }
+  ],
+  "osVersion" : "Version 27.0.1 (Build 26A434)",
+  "platform" : "macOS",
+  "safeAreaInsets" : {
+    "bottom" : 0,
+    "leading" : 0,
+    "top" : 0,
+    "trailing" : 0
+  },
+  "scaleFactor" : 2,
+  "screenId" : "03_controls_and_menus",
+  "screenTitle" : "Controls & Menus",
+  "viewportPoints" : {
+    "height" : 674,
+    "width" : 1024,
+    "x" : 0,
+    "y" : 0
+  }
+}

@@ -1,0 +1,187 @@
+{
+  "appearance" : "dark",
+  "deviceName" : "macOS Desktop Window (1120×760 @2x)",
+  "elements" : [
+    {
+      "frame" : {
+        "height" : 36,
+        "width" : 37,
+        "x" : 942,
+        "y" : 8
+      },
+      "id" : "toolbar_filter_button",
+      "kind" : "ToolbarButton",
+      "label" : "Filter"
+    },
+    {
+      "frame" : {
+        "height" : 36,
+        "width" : 37,
+        "x" : 979,
+        "y" : 8
+      },
+      "id" : "toolbar_share_button",
+      "kind" : "ToolbarButton",
+      "label" : "Share"
+    },
+    {
+      "frame" : {
+        "height" : 622,
+        "width" : 250,
+        "x" : 0,
+        "y" : 52
+      },
+      "id" : "navigation_sidebar",
+      "kind" : "Sidebar"
+    },
+    {
+      "frame" : {
+        "height" : 622,
+        "width" : 774,
+        "x" : 250,
+        "y" : 52
+      },
+      "id" : "navigation_detail",
+      "kind" : "DetailColumn",
+      "label" : "Collections & Tables"
+    },
+    {
+      "frame" : {
+        "height" : 283,
+        "width" : 734,
+        "x" : 270,
+        "y" : 72
+      },
+      "id" : "box_data_table",
+      "kind" : "GroupBox",
+      "label" : "Sortable Multi-Column Table"
+    },
+    {
+      "frame" : {
+        "height" : 33.08,
+        "width" : 214,
+        "x" : 16,
+        "y" : 75.46
+      },
+      "id" : "sidebar_row_01_liquid_glass",
+      "kind" : "SidebarRow",
+      "label" : "Liquid Glass"
+    },
+    {
+      "frame" : {
+        "height" : 256,
+        "width" : 724,
+        "x" : 275,
+        "y" : 94
+      },
+      "id" : "data_table_pipelines",
+      "kind" : "Table",
+      "label" : "GPU Pipelines"
+    },
+    {
+      "frame" : {
+        "height" : 33.08,
+        "width" : 214,
+        "x" : 16,
+        "y" : 117.46
+      },
+      "id" : "sidebar_row_02_system_settings",
+      "kind" : "SidebarRow",
+      "label" : "System Settings"
+    },
+    {
+      "frame" : {
+        "height" : 31.08,
+        "width" : 218,
+        "x" : 16,
+        "y" : 159.46
+      },
+      "id" : "sidebar_row_03_controls_and_menus",
+      "kind" : "SidebarRow",
+      "label" : "Controls & Menus"
+    },
+    {
+      "frame" : {
+        "height" : 32.08,
+        "width" : 216,
+        "x" : 16,
+        "y" : 199.46
+      },
+      "id" : "sidebar_row_04_search_and_inputs",
+      "kind" : "SidebarRow",
+      "label" : "Search & Inputs"
+    },
+    {
+      "frame" : {
+        "height" : 32.08,
+        "width" : 214,
+        "x" : 16,
+        "y" : 240.46
+      },
+      "id" : "sidebar_row_05_collections",
+      "kind" : "SidebarRow",
+      "label" : "Collections & Tables"
+    },
+    {
+      "frame" : {
+        "height" : 32.08,
+        "width" : 217,
+        "x" : 16,
+        "y" : 281.46
+      },
+      "id" : "sidebar_row_06_indicators_and_empty",
+      "kind" : "SidebarRow",
+      "label" : "Progress & Gauges"
+    },
+    {
+      "frame" : {
+        "height" : 35.08,
+        "width" : 213,
+        "x" : 16,
+        "y" : 322.46
+      },
+      "id" : "sidebar_row_07_presentations",
+      "kind" : "SidebarRow",
+      "label" : "Sheets & Alerts"
+    },
+    {
+      "frame" : {
+        "height" : 283,
+        "width" : 734,
+        "x" : 270,
+        "y" : 371
+      },
+      "id" : "box_outline_hierarchy",
+      "kind" : "GroupBox",
+      "label" : "Expandable Outline Hierarchy"
+    },
+    {
+      "frame" : {
+        "height" : 256,
+        "width" : 724,
+        "x" : 275,
+        "y" : 393
+      },
+      "id" : "outline_list_workspace",
+      "kind" : "OutlineList",
+      "label" : "Workspace Hierarchy"
+    }
+  ],
+  "osVersion" : "Version 27.0.1 (Build 26A434)",
+  "platform" : "macOS",
+  "safeAreaInsets" : {
+    "bottom" : 0,
+    "leading" : 0,
+    "top" : 0,
+    "trailing" : 0
+  },
+  "scaleFactor" : 2,
+  "screenId" : "05_collections",
+  "screenTitle" : "Collections & Tables",
+  "viewportPoints" : {
+    "height" : 674,
+    "width" : 1024,
+    "x" : 0,
+    "y" : 0
+  }
+}

@@ -1,0 +1,307 @@
+{
+  "appearance" : "dark",
+  "deviceName" : "iPad Pro 11-inch (M5)",
+  "elements" : [
+    {
+      "frame" : {
+        "height" : 30,
+        "width" : 24.5,
+        "x" : -12.25,
+        "y" : -15
+      },
+      "id" : "toolbar_share_button",
+      "kind" : "ToolbarButton",
+      "label" : "Share"
+    },
+    {
+      "frame" : {
+        "height" : 17,
+        "width" : 27,
+        "x" : -13.5,
+        "y" : -8.5
+      },
+      "id" : "toolbar_filter_button",
+      "kind" : "ToolbarButton",
+      "label" : "Filter"
+    },
+    {
+      "frame" : {
+        "height" : 1104,
+        "width" : 320,
+        "x" : 0,
+        "y" : 86
+      },
+      "id" : "navigation_sidebar",
+      "kind" : "Sidebar"
+    },
+    {
+      "frame" : {
+        "height" : 1052,
+        "width" : 514,
+        "x" : 320,
+        "y" : 138
+      },
+      "id" : "controls_scroll",
+      "kind" : "ScrollView"
+    },
+    {
+      "frame" : {
+        "height" : 1052,
+        "width" : 514,
+        "x" : 320,
+        "y" : 138
+      },
+      "id" : "navigation_detail",
+      "kind" : "DetailColumn",
+      "label" : "Controls & Menus"
+    },
+    {
+      "frame" : {
+        "height" : 37,
+        "width" : 256,
+        "x" : 32,
+        "y" : 141
+      },
+      "id" : "sidebar_row_01_liquid_glass",
+      "kind" : "SidebarRow",
+      "label" : "Liquid Glass"
+    },
+    {
+      "frame" : {
+        "height" : 203.3,
+        "width" : 474,
+        "x" : 340,
+        "y" : 158
+      },
+      "id" : "box_button_hierarchy",
+      "kind" : "GroupBox",
+      "label" : "Button Styles & Semantic Roles"
+    },
+    {
+      "frame" : {
+        "height" : 37,
+        "width" : 249,
+        "x" : 32,
+        "y" : 200
+      },
+      "id" : "sidebar_row_02_system_settings",
+      "kind" : "SidebarRow",
+      "label" : "System Settings"
+    },
+    {
+      "frame" : {
+        "height" : 37,
+        "width" : 250,
+        "x" : 32,
+        "y" : 259
+      },
+      "id" : "sidebar_row_03_controls_and_menus",
+      "kind" : "SidebarRow",
+      "label" : "Controls & Menus"
+    },
+    {
+      "frame" : {
+        "height" : 37,
+        "width" : 252,
+        "x" : 32,
+        "y" : 318
+      },
+      "id" : "sidebar_row_04_search_and_inputs",
+      "kind" : "SidebarRow",
+      "label" : "Search & Inputs"
+    },
+    {
+      "frame" : {
+        "height" : 37,
+        "width" : 251,
+        "x" : 32,
+        "y" : 377
+      },
+      "id" : "sidebar_row_05_collections",
+      "kind" : "SidebarRow",
+      "label" : "Collections & Tables"
+    },
+    {
+      "frame" : {
+        "height" : 169.81,
+        "width" : 474,
+        "x" : 340,
+        "y" : 381.3
+      },
+      "id" : "box_control_sizes",
+      "kind" : "GroupBox",
+      "label" : "Control Size Scale"
+    },
+    {
+      "frame" : {
+        "height" : 37,
+        "width" : 256,
+        "x" : 32,
+        "y" : 436
+      },
+      "id" : "sidebar_row_06_indicators_and_empty",
+      "kind" : "SidebarRow",
+      "label" : "Progress & Gauges"
+    },
+    {
+      "frame" : {
+        "height" : 50.5,
+        "width" : 83.5,
+        "x" : 580,
+        "y" : 484.61
+      },
+      "id" : "btn_size_large",
+      "kind" : "Button",
+      "label" : "Large"
+    },
+    {
+      "frame" : {
+        "height" : 34.5,
+        "width" : 82,
+        "x" : 486,
+        "y" : 492.61
+      },
+      "id" : "btn_size_regular",
+      "kind" : "Button",
+      "label" : "Regular"
+    },
+    {
+      "frame" : {
+        "height" : 37,
+        "width" : 255.5,
+        "x" : 32,
+        "y" : 495
+      },
+      "id" : "sidebar_row_07_presentations",
+      "kind" : "SidebarRow",
+      "label" : "Sheets & Alerts"
+    },
+    {
+      "frame" : {
+        "height" : 28,
+        "width" : 48.5,
+        "x" : 356,
+        "y" : 495.86
+      },
+      "id" : "btn_size_mini",
+      "kind" : "Button",
+      "label" : "Mini"
+    },
+    {
+      "frame" : {
+        "height" : 28,
+        "width" : 57.5,
+        "x" : 416.5,
+        "y" : 495.86
+      },
+      "id" : "btn_size_small",
+      "kind" : "Button",
+      "label" : "Small"
+    },
+    {
+      "frame" : {
+        "height" : 101.81,
+        "width" : 474,
+        "x" : 340,
+        "y" : 571.11
+      },
+      "id" : "box_menus_control_groups",
+      "kind" : "GroupBox",
+      "label" : "Control Groups & Pull-Down Menus"
+    },
+    {
+      "frame" : {
+        "height" : 34.5,
+        "width" : 160,
+        "x" : 622,
+        "y" : 622.42
+      },
+      "id" : "menu_sort",
+      "kind" : "Menu",
+      "label" : "Sort Menu"
+    },
+    {
+      "frame" : {
+        "height" : 31,
+        "width" : 250,
+        "x" : 356,
+        "y" : 624.17
+      },
+      "id" : "control_group_nav",
+      "kind" : "ControlGroup",
+      "label" : "NavigationGroup"
+    },
+    {
+      "frame" : {
+        "height" : 149.3,
+        "width" : 474,
+        "x" : 340,
+        "y" : 692.92
+      },
+      "id" : "box_choice_controls",
+      "kind" : "GroupBox",
+      "label" : "Toggles & Selection Pickers"
+    },
+    {
+      "frame" : {
+        "height" : 34.5,
+        "width" : 80.5,
+        "x" : 620.5,
+        "y" : 744.71
+      },
+      "id" : "toggle_button_bold",
+      "kind" : "ButtonToggle",
+      "label" : "Bold"
+    },
+    {
+      "frame" : {
+        "height" : 34.5,
+        "width" : 81,
+        "x" : 717,
+        "y" : 744.71
+      },
+      "id" : "toggle_button_italic",
+      "kind" : "ButtonToggle",
+      "label" : "Italic"
+    },
+    {
+      "frame" : {
+        "height" : 28,
+        "width" : 248.5,
+        "x" : 356,
+        "y" : 747.96
+      },
+      "id" : "toggle_switch_style",
+      "kind" : "SwitchToggle",
+      "label" : "Live Notifications"
+    },
+    {
+      "frame" : {
+        "height" : 31,
+        "width" : 442,
+        "x" : 356,
+        "y" : 795.21
+      },
+      "id" : "picker_alignment_segmented",
+      "kind" : "SegmentedPicker",
+      "label" : "Alignment"
+    }
+  ],
+  "osVersion" : "Version 27.2 (Build 24B8117)",
+  "platform" : "iPadOS",
+  "safeAreaInsets" : {
+    "bottom" : 20,
+    "leading" : 0,
+    "top" : 32,
+    "trailing" : 0
+  },
+  "scaleFactor" : 2,
+  "screenId" : "03_controls_and_menus",
+  "screenTitle" : "Controls & Menus",
+  "viewportPoints" : {
+    "height" : 1210,
+    "width" : 834,
+    "x" : 0,
+    "y" : 0
+  }
+}

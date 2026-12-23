@@ -1,0 +1,573 @@
+{
+  "appearance" : "dark",
+  "deviceName" : "iPhone 18 Pro",
+  "elements" : [
+    {
+      "frame" : {
+        "height" : 30,
+        "width" : 24.67,
+        "x" : -12.33,
+        "y" : -15
+      },
+      "id" : "toolbar_share_button",
+      "kind" : "ToolbarButton",
+      "label" : "Share"
+    },
+    {
+      "frame" : {
+        "height" : 17,
+        "width" : 27.33,
+        "x" : -13.67,
+        "y" : -8.5
+      },
+      "id" : "toolbar_filter_button",
+      "kind" : "ToolbarButton",
+      "label" : "Filter"
+    },
+    {
+      "frame" : {
+        "height" : 623,
+        "width" : 402.33,
+        "x" : -0.17,
+        "y" : 168
+      },
+      "id" : "inputs_scroll",
+      "kind" : "ScrollView"
+    },
+    {
+      "frame" : {
+        "height" : 623,
+        "width" : 402,
+        "x" : 0,
+        "y" : 168
+      },
+      "id" : "compact_collections_list",
+      "kind" : "GroupedList"
+    },
+    {
+      "frame" : {
+        "height" : 623,
+        "width" : 402,
+        "x" : 0,
+        "y" : 168
+      },
+      "id" : "controls_scroll",
+      "kind" : "ScrollView"
+    },
+    {
+      "frame" : {
+        "height" : 623,
+        "width" : 402,
+        "x" : 0,
+        "y" : 168
+      },
+      "id" : "liquid_glass_scroll",
+      "kind" : "ScrollView"
+    },
+    {
+      "frame" : {
+        "height" : 623,
+        "width" : 402,
+        "x" : 0,
+        "y" : 168
+      },
+      "id" : "system_settings_form",
+      "kind" : "GroupedForm"
+    },
+    {
+      "frame" : {
+        "height" : 68.33,
+        "width" : 330,
+        "x" : 36,
+        "y" : 183
+      },
+      "id" : "settings_profile_header",
+      "kind" : "ProfileRow",
+      "label" : "Tessera Studio"
+    },
+    {
+      "frame" : {
+        "height" : 252.31,
+        "width" : 362.67,
+        "x" : 19.67,
+        "y" : 188
+      },
+      "id" : "box_search_tokens",
+      "kind" : "GroupBox",
+      "label" : "Search Tokens & Matching Symbols"
+    },
+    {
+      "frame" : {
+        "height" : 201.98,
+        "width" : 362,
+        "x" : 20,
+        "y" : 188
+      },
+      "id" : "box_button_hierarchy",
+      "kind" : "GroupBox",
+      "label" : "Button Styles & Semantic Roles"
+    },
+    {
+      "frame" : {
+        "height" : 300,
+        "width" : 362,
+        "x" : 20,
+        "y" : 188
+      },
+      "id" : "hero_glass_stage",
+      "kind" : "HeroCard"
+    },
+    {
+      "frame" : {
+        "height" : 40.33,
+        "width" : 330.67,
+        "x" : 35.67,
+        "y" : 238.98
+      },
+      "id" : "search_token_bar",
+      "kind" : "TokenRow"
+    },
+    {
+      "frame" : {
+        "height" : 20.33,
+        "width" : 330,
+        "x" : 36,
+        "y" : 340.17
+      },
+      "id" : "toggle_airplane_mode",
+      "kind" : "Toggle",
+      "label" : "Airplane Mode"
+    },
+    {
+      "frame" : {
+        "height" : 20.33,
+        "width" : 330,
+        "x" : 36,
+        "y" : 392.17
+      },
+      "id" : "toggle_wifi",
+      "kind" : "Toggle",
+      "label" : "Wi-Fi"
+    },
+    {
+      "frame" : {
+        "height" : 189.31,
+        "width" : 362,
+        "x" : 20,
+        "y" : 409.98
+      },
+      "id" : "box_control_sizes",
+      "kind" : "GroupBox",
+      "label" : "Control Size Scale"
+    },
+    {
+      "frame" : {
+        "height" : 72,
+        "width" : 362,
+        "x" : 20,
+        "y" : 416
+      },
+      "id" : "hero_glass_container",
+      "kind" : "GlassEffectContainer"
+    },
+    {
+      "frame" : {
+        "height" : 40,
+        "width" : 40,
+        "x" : 326,
+        "y" : 432
+      },
+      "id" : "glass_circle_clear",
+      "kind" : "LiquidGlassCircle",
+      "label" : "AirPlay"
+    },
+    {
+      "frame" : {
+        "height" : 38,
+        "width" : 106,
+        "x" : 36,
+        "y" : 433
+      },
+      "id" : "glass_pill_play",
+      "kind" : "LiquidGlassPill",
+      "label" : "Playing"
+    },
+    {
+      "frame" : {
+        "height" : 38,
+        "width" : 141.33,
+        "x" : 154,
+        "y" : 433
+      },
+      "id" : "glass_pill_tinted",
+      "kind" : "LiquidGlassPill",
+      "label" : "Spatial 72%"
+    },
+    {
+      "frame" : {
+        "height" : 20.33,
+        "width" : 330,
+        "x" : 36,
+        "y" : 444.17
+      },
+      "id" : "labeled_network",
+      "kind" : "LabeledContent",
+      "label" : "Current Network"
+    },
+    {
+      "frame" : {
+        "height" : 326.65,
+        "width" : 362.67,
+        "x" : 19.67,
+        "y" : 460.31
+      },
+      "id" : "box_text_fields",
+      "kind" : "GroupBox",
+      "label" : "Text Fields & Secure Inputs"
+    },
+    {
+      "frame" : {
+        "height" : 219.67,
+        "width" : 362,
+        "x" : 20,
+        "y" : 508
+      },
+      "id" : "glass_buttons_card",
+      "kind" : "Card"
+    },
+    {
+      "frame" : {
+        "height" : 34,
+        "width" : 330.67,
+        "x" : 35.67,
+        "y" : 531.96
+      },
+      "id" : "textfield_project_title",
+      "kind" : "TextField",
+      "label" : "Project Name"
+    },
+    {
+      "frame" : {
+        "height" : 50.33,
+        "width" : 83.33,
+        "x" : 260,
+        "y" : 532.95
+      },
+      "id" : "btn_size_large",
+      "kind" : "Button",
+      "label" : "Large"
+    },
+    {
+      "frame" : {
+        "height" : 34.33,
+        "width" : 82,
+        "x" : 166,
+        "y" : 540.95
+      },
+      "id" : "btn_size_regular",
+      "kind" : "Button",
+      "label" : "Regular"
+    },
+    {
+      "frame" : {
+        "height" : 28,
+        "width" : 48.67,
+        "x" : 36,
+        "y" : 544.12
+      },
+      "id" : "btn_size_mini",
+      "kind" : "Button",
+      "label" : "Mini"
+    },
+    {
+      "frame" : {
+        "height" : 28,
+        "width" : 57.33,
+        "x" : 96.67,
+        "y" : 544.12
+      },
+      "id" : "btn_size_small",
+      "kind" : "Button",
+      "label" : "Small"
+    },
+    {
+      "frame" : {
+        "height" : 31,
+        "width" : 330,
+        "x" : 36,
+        "y" : 553
+      },
+      "id" : "picker_theme_segmented",
+      "kind" : "SegmentedPicker",
+      "label" : "Theme Mode"
+    },
+    {
+      "frame" : {
+        "height" : 56.33,
+        "width" : 95,
+        "x" : 248,
+        "y" : 594.33
+      },
+      "id" : "btn_glass_icon",
+      "kind" : "Button",
+      "label" : "Bookmark"
+    },
+    {
+      "frame" : {
+        "height" : 34,
+        "width" : 330.67,
+        "x" : 35.67,
+        "y" : 600.3
+      },
+      "id" : "textfield_bundle_id",
+      "kind" : "TextField",
+      "label" : "Bundle Identifier"
+    },
+    {
+      "frame" : {
+        "height" : 34.33,
+        "width" : 100,
+        "x" : 40,
+        "y" : 605.33
+      },
+      "id" : "btn_glass_prominent",
+      "kind" : "Button",
+      "label" : "Download"
+    },
+    {
+      "frame" : {
+        "height" : 34.33,
+        "width" : 84,
+        "x" : 152,
+        "y" : 605.33
+      },
+      "id" : "btn_glass_regular",
+      "kind" : "Button",
+      "label" : "Preview"
+    },
+    {
+      "frame" : {
+        "height" : 20.33,
+        "width" : 330,
+        "x" : 36,
+        "y" : 614.83
+      },
+      "id" : "toggle_true_tone",
+      "kind" : "Toggle",
+      "label" : "True Tone Optics"
+    },
+    {
+      "frame" : {
+        "height" : 123.31,
+        "width" : 362,
+        "x" : 20,
+        "y" : 619.28
+      },
+      "id" : "box_menus_control_groups",
+      "kind" : "GroupBox",
+      "label" : "Control Groups & Pull-Down Menus"
+    },
+    {
+      "frame" : {
+        "height" : 57,
+        "width" : 330,
+        "x" : 36,
+        "y" : 666
+      },
+      "id" : "slider_brightness",
+      "kind" : "Slider",
+      "label" : "Display Brightness"
+    },
+    {
+      "frame" : {
+        "height" : 31,
+        "width" : 322,
+        "x" : 40,
+        "y" : 666.67
+      },
+      "id" : "glass_card_slider",
+      "kind" : "Slider"
+    },
+    {
+      "frame" : {
+        "height" : 34,
+        "width" : 330.67,
+        "x" : 35.67,
+        "y" : 668.63
+      },
+      "id" : "textfield_placeholder",
+      "kind" : "TextField",
+      "label" : "Optional Tagline"
+    },
+    {
+      "frame" : {
+        "height" : 56.33,
+        "width" : 118.33,
+        "x" : 231.67,
+        "y" : 670.26
+      },
+      "id" : "menu_sort",
+      "kind" : "Menu",
+      "label" : "Sort Menu"
+    },
+    {
+      "frame" : {
+        "height" : 31,
+        "width" : 179.67,
+        "x" : 36,
+        "y" : 682.93
+      },
+      "id" : "control_group_nav",
+      "kind" : "ControlGroup",
+      "label" : "NavigationGroup"
+    },
+    {
+      "frame" : {
+        "height" : 34,
+        "width" : 330.67,
+        "x" : 35.67,
+        "y" : 736.96
+      },
+      "id" : "securefield_token",
+      "kind" : "SecureField",
+      "label" : "Signing Token"
+    },
+    {
+      "frame" : {
+        "height" : 170.33,
+        "width" : 362,
+        "x" : 20,
+        "y" : 747.67
+      },
+      "id" : "fused_glass_card",
+      "kind" : "Card"
+    },
+    {
+      "frame" : {
+        "height" : 57,
+        "width" : 330,
+        "x" : 36,
+        "y" : 753
+      },
+      "id" : "slider_stepped_columns",
+      "kind" : "SteppedSlider",
+      "label" : "Snapped Grid Columns"
+    },
+    {
+      "frame" : {
+        "height" : 178.32,
+        "width" : 362,
+        "x" : 20,
+        "y" : 762.59
+      },
+      "id" : "box_choice_controls",
+      "kind" : "GroupBox",
+      "label" : "Toggles & Selection Pickers"
+    },
+    {
+      "frame" : {
+        "height" : 229.98,
+        "width" : 362.67,
+        "x" : 19.67,
+        "y" : 806.96
+      },
+      "id" : "box_text_editor",
+      "kind" : "GroupBox",
+      "label" : "Multiline Text Editor"
+    },
+    {
+      "frame" : {
+        "height" : 64.33,
+        "width" : 137.33,
+        "x" : 36,
+        "y" : 813.58
+      },
+      "id" : "toggle_switch_style",
+      "kind" : "SwitchToggle",
+      "label" : "Live Notifications"
+    },
+    {
+      "frame" : {
+        "height" : 34.33,
+        "width" : 80.33,
+        "x" : 189.33,
+        "y" : 828.58
+      },
+      "id" : "toggle_button_bold",
+      "kind" : "ButtonToggle",
+      "label" : "Bold"
+    },
+    {
+      "frame" : {
+        "height" : 34.33,
+        "width" : 80.33,
+        "x" : 285.67,
+        "y" : 828.58
+      },
+      "id" : "toggle_button_italic",
+      "kind" : "ButtonToggle",
+      "label" : "Italic"
+    },
+    {
+      "frame" : {
+        "height" : 44,
+        "width" : 148,
+        "x" : 40,
+        "y" : 854
+      },
+      "id" : "fused_glass_cluster",
+      "kind" : "GlassEffectContainer",
+      "label" : "MergedTools"
+    },
+    {
+      "frame" : {
+        "height" : 44,
+        "width" : 104,
+        "x" : 212,
+        "y" : 854
+      },
+      "id" : "separate_glass_cluster",
+      "kind" : "GlassEffectContainer",
+      "label" : "SeparateActions"
+    },
+    {
+      "frame" : {
+        "height" : 124,
+        "width" : 330.67,
+        "x" : 35.67,
+        "y" : 858.6
+      },
+      "id" : "texteditor_release_notes",
+      "kind" : "TextEditor",
+      "label" : "Release Notes"
+    },
+    {
+      "frame" : {
+        "height" : 31,
+        "width" : 330,
+        "x" : 36,
+        "y" : 893.91
+      },
+      "id" : "picker_alignment_segmented",
+      "kind" : "SegmentedPicker",
+      "label" : "Alignment"
+    }
+  ],
+  "osVersion" : "Version 27.2 (Build 24B8117)",
+  "platform" : "iOS",
+  "safeAreaInsets" : {
+    "bottom" : 34,
+    "leading" : 0,
+    "top" : 62,
+    "trailing" : 0
+  },
+  "scaleFactor" : 3,
+  "screenId" : "03_controls_and_menus",
+  "screenTitle" : "Controls & Menus",
+  "viewportPoints" : {
+    "height" : 874,
+    "width" : 402,
+    "x" : 0,
+    "y" : 0
+  }
+}

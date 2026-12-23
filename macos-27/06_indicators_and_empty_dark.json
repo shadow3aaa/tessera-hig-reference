@@ -1,0 +1,263 @@
+{
+  "appearance" : "dark",
+  "deviceName" : "macOS Desktop Window (1120×760 @2x)",
+  "elements" : [
+    {
+      "frame" : {
+        "height" : 36,
+        "width" : 37,
+        "x" : 942,
+        "y" : 8
+      },
+      "id" : "toolbar_filter_button",
+      "kind" : "ToolbarButton",
+      "label" : "Filter"
+    },
+    {
+      "frame" : {
+        "height" : 36,
+        "width" : 37,
+        "x" : 979,
+        "y" : 8
+      },
+      "id" : "toolbar_share_button",
+      "kind" : "ToolbarButton",
+      "label" : "Share"
+    },
+    {
+      "frame" : {
+        "height" : 622,
+        "width" : 250,
+        "x" : 0,
+        "y" : 52
+      },
+      "id" : "navigation_sidebar",
+      "kind" : "Sidebar"
+    },
+    {
+      "frame" : {
+        "height" : 622,
+        "width" : 774,
+        "x" : 250,
+        "y" : 52
+      },
+      "id" : "indicators_scroll",
+      "kind" : "ScrollView"
+    },
+    {
+      "frame" : {
+        "height" : 622,
+        "width" : 774,
+        "x" : 250,
+        "y" : 52
+      },
+      "id" : "navigation_detail",
+      "kind" : "DetailColumn",
+      "label" : "Progress & Gauges"
+    },
+    {
+      "frame" : {
+        "height" : 128.12,
+        "width" : 717,
+        "x" : 270,
+        "y" : 72
+      },
+      "id" : "box_progress_views",
+      "kind" : "GroupBox",
+      "label" : "Determinate Progress Views"
+    },
+    {
+      "frame" : {
+        "height" : 33.08,
+        "width" : 214,
+        "x" : 16,
+        "y" : 75.46
+      },
+      "id" : "sidebar_row_01_liquid_glass",
+      "kind" : "SidebarRow",
+      "label" : "Liquid Glass"
+    },
+    {
+      "frame" : {
+        "height" : 47,
+        "width" : 707,
+        "x" : 275,
+        "y" : 98.12
+      },
+      "id" : "progress_linear_pipelines",
+      "kind" : "ProgressView",
+      "label" : "Precompiling Pipelines"
+    },
+    {
+      "frame" : {
+        "height" : 33.08,
+        "width" : 214,
+        "x" : 16,
+        "y" : 117.46
+      },
+      "id" : "sidebar_row_02_system_settings",
+      "kind" : "SidebarRow",
+      "label" : "System Settings"
+    },
+    {
+      "frame" : {
+        "height" : 31.08,
+        "width" : 218,
+        "x" : 16,
+        "y" : 159.46
+      },
+      "id" : "sidebar_row_03_controls_and_menus",
+      "kind" : "SidebarRow",
+      "label" : "Controls & Menus"
+    },
+    {
+      "frame" : {
+        "height" : 34,
+        "width" : 707,
+        "x" : 275,
+        "y" : 161.12
+      },
+      "id" : "progress_linear_tinted",
+      "kind" : "ProgressView",
+      "label" : "Asset Bundle Verification"
+    },
+    {
+      "frame" : {
+        "height" : 32.08,
+        "width" : 216,
+        "x" : 16,
+        "y" : 199.46
+      },
+      "id" : "sidebar_row_04_search_and_inputs",
+      "kind" : "SidebarRow",
+      "label" : "Search & Inputs"
+    },
+    {
+      "frame" : {
+        "height" : 184.07,
+        "width" : 717,
+        "x" : 270,
+        "y" : 220.12
+      },
+      "id" : "box_gauges",
+      "kind" : "GroupBox",
+      "label" : "Capacity & Accessory Gauges"
+    },
+    {
+      "frame" : {
+        "height" : 32.08,
+        "width" : 215,
+        "x" : 16,
+        "y" : 240.46
+      },
+      "id" : "sidebar_row_05_collections",
+      "kind" : "SidebarRow",
+      "label" : "Collections & Tables"
+    },
+    {
+      "frame" : {
+        "height" : 57.95,
+        "width" : 707,
+        "x" : 275,
+        "y" : 246.25
+      },
+      "id" : "gauge_linear_capacity",
+      "kind" : "Gauge",
+      "label" : "Frame Budget"
+    },
+    {
+      "frame" : {
+        "height" : 32.08,
+        "width" : 214,
+        "x" : 16,
+        "y" : 281.46
+      },
+      "id" : "sidebar_row_06_indicators_and_empty",
+      "kind" : "SidebarRow",
+      "label" : "Progress & Gauges"
+    },
+    {
+      "frame" : {
+        "height" : 58,
+        "width" : 58,
+        "x" : 275,
+        "y" : 322.2
+      },
+      "id" : "gauge_circular_gpu",
+      "kind" : "CircularGauge",
+      "label" : "GPU"
+    },
+    {
+      "frame" : {
+        "height" : 58,
+        "width" : 58,
+        "x" : 357,
+        "y" : 322.2
+      },
+      "id" : "gauge_circular_vram",
+      "kind" : "CircularCapacityGauge",
+      "label" : "VRAM"
+    },
+    {
+      "frame" : {
+        "height" : 35.08,
+        "width" : 213,
+        "x" : 16,
+        "y" : 322.46
+      },
+      "id" : "sidebar_row_07_presentations",
+      "kind" : "SidebarRow",
+      "label" : "Sheets & Alerts"
+    },
+    {
+      "frame" : {
+        "height" : 36,
+        "width" : 543,
+        "x" : 439,
+        "y" : 352.2
+      },
+      "id" : "gauge_accessory_linear",
+      "kind" : "AccessoryLinearGauge",
+      "label" : "Thermal Headroom"
+    },
+    {
+      "frame" : {
+        "height" : 247,
+        "width" : 717,
+        "x" : 270,
+        "y" : 424.2
+      },
+      "id" : "box_empty_state",
+      "kind" : "GroupBox",
+      "label" : "Content Unavailable View"
+    },
+    {
+      "frame" : {
+        "height" : 220,
+        "width" : 707,
+        "x" : 275,
+        "y" : 446.2
+      },
+      "id" : "content_unavailable_traces",
+      "kind" : "ContentUnavailableView",
+      "label" : "No Recorded Trace Snapshots"
+    }
+  ],
+  "osVersion" : "Version 27.0.1 (Build 26A434)",
+  "platform" : "macOS",
+  "safeAreaInsets" : {
+    "bottom" : 0,
+    "leading" : 0,
+    "top" : 0,
+    "trailing" : 0
+  },
+  "scaleFactor" : 2,
+  "screenId" : "06_indicators_and_empty",
+  "screenTitle" : "Progress & Gauges",
+  "viewportPoints" : {
+    "height" : 674,
+    "width" : 1024,
+    "x" : 0,
+    "y" : 0
+  }
+}
